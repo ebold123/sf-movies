@@ -1,14 +1,6 @@
 [
   {
     "theater": "Madrone Art Bar",
-    "title": "Hella Cheese",
-    "startTime": "2027-05-14T21:30:00-07:00",
-    "endTime": "2027-05-15T01:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2027-01-08/2027-05-14/",
-    "synopsis": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "Madrone x Gamescape: Monthly Game Night",
     "startTime": "2027-05-01T16:00:00-07:00",
     "endTime": "2027-05-01T19:00:00-07:00",
@@ -185,6 +177,14 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "Hella Cheese",
+    "startTime": "2027-05-14T21:30:00-07:00",
+    "endTime": "2027-05-15T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2027-01-08/2027-05-14/",
+    "synopsis": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Jim Washington",
     "startTime": "2027-05-15T18:30:00-07:00",
     "endTime": "2027-05-15T20:30:00-07:00",
@@ -270,5 +270,29 @@
     "endTime": "2027-05-21T23:30:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/wild-card-2026-04-17-2027-01-15/2027-05-21/",
     "synopsis": "Ante up! DJs King Most and White Mike host a night of drinks and dancing, dealing out your favorite hip hop, funk and dance jams—including some unexpected gems. Music starts at 9pm. $10 cover at 9:30pm / 21 & up w/ID"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Let&#8217;s Go Disco",
+    "startTime": "2027-05-22T04:00:00-07:00",
+    "endTime": "2027-05-23T03:59:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/lets-go-disco-4/2027-05-22/",
+    "synopsis": "Celebrating the release of his new EP, Live Or Die By Love, welcome Lovetempo aka Mattie Safer (The Rapture) to the party!\n \nMattie is a multi-instrumentalist who cut his teeth in the New York City rock and punk scene as a bassist, keyboardist, and vocalist with the genre-bending group The Rapture in the ‘00s. Currently you can find Mattie running around with some daytime disco pioneer’s 🪩 and fronting his most recent project, Lovetempo.\n \nBe yourself. Dress to dance.\n \nmotel club presents\nLet’s Go Disco\nwith special guest\nLOVETEMPO\n(mattie safer, the rapture)\nSaturday February 22\nMadrone, San Francisco\n \n@motel.club\n@itslovetempo\n@mattiesafer\n@madroneartbar"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Garage O’Clock Rock",
+    "startTime": "2027-05-22T18:00:00-07:00",
+    "endTime": "2027-05-22T21:00:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/garage-oclock-rock/2027-05-22/",
+    "synopsis": "Garage O’Clock Rock with DJ Scooter Stalin and DJ Grooves McFard spinning 80s, reggae, rocksteady, surf, Hawaiian, oldies, and garage. 6 – 9pm NO COVER"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Let&#8217;s Go Disco",
+    "startTime": "2027-05-22T21:30:00-07:00",
+    "endTime": "2027-05-23T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/lets-go-disco-8-2026-01-24-2026-02-28-2026-03-28-2026-04-25-2026-07-25-2026-11-28-2026-12-26/2027-05-22/",
+    "synopsis": "Let’s Go Disco in San Francisco 🌈 🪩\nEarly arrival recommended.\nBe yourself. Dress to dance.\nmotel club presents\nLet’s Go Disco\nMadrone Art Bar\n$10 9:30pm\n \n@motel.club\n@madroneartbar"
   }
 ]

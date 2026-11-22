@@ -41,19 +41,11 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Hella Cheese",
-    "startTime": "2027-01-08T21:30:00-08:00",
-    "endTime": "2027-01-09T01:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2027-01-08/2027-01-08/",
-    "synopsis": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "WILD CARD",
-    "startTime": "2027-01-15T21:00:00-08:00",
-    "endTime": "2027-01-15T23:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/wild-card-2026-04-17-2027-01-15/2027-01-15/",
-    "synopsis": "Ante up! DJs King Most and White Mike host a night of drinks and dancing, dealing out your favorite hip hop, funk and dance jams—including some unexpected gems. Music starts at 9pm. $10 cover at 9:30pm / 21 & up w/ID"
+    "title": "Monthly Trivia Night",
+    "startTime": "2027-01-13T19:00:00-08:00",
+    "endTime": "2027-01-13T21:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/monthly-trivia-night-2027-01-13/2027-01-13/",
+    "synopsis": "7-9PM, Free\nThe 2nd Wednesday of every month. Join us for a new monthly trivia night @ Madrone!"
   },
   {
     "theater": "Madrone Art Bar",
@@ -169,6 +161,14 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "Hella Cheese",
+    "startTime": "2027-01-08T21:30:00-08:00",
+    "endTime": "2027-01-09T01:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2027-01-08/2027-01-08/",
+    "synopsis": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "STRAIGHTEN IT OUT",
     "startTime": "2027-01-09T04:00:00-08:00",
     "endTime": "2027-01-10T03:59:00-08:00",
@@ -225,14 +225,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Monthly Trivia Night",
-    "startTime": "2027-01-13T19:00:00-08:00",
-    "endTime": "2027-01-13T21:00:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/monthly-trivia-night-2026-12-09/2027-01-13/",
-    "synopsis": "7-9PM, Free\nThe 2nd Wednesday of every month. Join us for a new monthly trivia night @ Madrone!"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "MADRONE OPEN DECKS",
     "startTime": "2027-01-13T21:30:00-08:00",
     "endTime": "2027-01-14T00:30:00-08:00",
@@ -262,6 +254,14 @@
     "endTime": "2027-01-15T20:30:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/twang-peaks-4/2027-01-15/",
     "synopsis": "Bluegrass, Swing & other S$*t\n6:30-8:30pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "WILD CARD",
+    "startTime": "2027-01-15T21:00:00-08:00",
+    "endTime": "2027-01-15T23:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/wild-card-2026-04-17-2027-01-15/2027-01-15/",
+    "synopsis": "Ante up! DJs King Most and White Mike host a night of drinks and dancing, dealing out your favorite hip hop, funk and dance jams—including some unexpected gems. Music starts at 9pm. $10 cover at 9:30pm / 21 & up w/ID"
   },
   {
     "theater": "Madrone Art Bar",

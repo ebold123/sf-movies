@@ -57,43 +57,19 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "LIVE MODEL TUESDAY SKETCH",
-    "startTime": "2026-12-08T18:30:00-08:00",
-    "endTime": "2026-12-08T20:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/livemodelsketch-2026-06-23-2026-10-06-2026-11-03-2026-12-08/",
-    "synopsis": "LIVE MODEL TUESDAY SKETCH\nhosted by Sketchboard Co.\n$15 fee to draw the model\nEvery Tuesday 6:30 to 8:30 PM\nwith live music by Twango\nBring your own materials\nNo Photos Please Respect the Models"
+    "title": "Monthly Trivia Night",
+    "startTime": "2026-12-09T19:00:00-08:00",
+    "endTime": "2026-12-09T21:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/monthly-trivia-night-2026-12-09/",
+    "synopsis": "7-9PM, Free\nThe 2nd Wednesday of every month. Join us for a new monthly trivia night @ Madrone!"
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Hella Cheese",
-    "startTime": "2026-12-11T21:30:00-08:00",
-    "endTime": "2026-12-12T01:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2026-12-11/",
-    "synopsis": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM\nGuarantee your spot!"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "WILD CARD",
-    "startTime": "2026-12-18T21:00:00-08:00",
-    "endTime": "2026-12-18T23:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/wild-card-2026-04-17-2026-12-18/",
-    "synopsis": "Ante up! DJs King Most and White Mike host a night of drinks and dancing, dealing out your favorite hip hop, funk and dance jams—including some unexpected gems. Music starts at 9pm. $10 cover at 9:30pm / 21 & up w/ID"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "Karaoke",
-    "startTime": "2026-12-22T21:30:00-08:00",
-    "endTime": "2026-12-23T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2026-12-22/",
-    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "Karaoke",
-    "startTime": "2026-12-29T21:30:00-08:00",
-    "endTime": "2026-12-30T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2026-12-29/",
-    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
+    "title": "Young Hot Fun People of NoPa Neighborhood Mixer",
+    "startTime": "2026-12-01T19:00:00-08:00",
+    "endTime": "2026-12-02T00:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/young-hot-fun-people-of-nopa-holiday-party/",
+    "synopsis": "Join the Young Hot Fun People of NoPa crew for a Tuesday night neighborhood mixer at Madrone with music by Twango! 7:00 PM to 12:00 AM 🪩✨🥂🤍"
   },
   {
     "theater": "Madrone Art Bar",
@@ -201,19 +177,19 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "LIVE MODEL TUESDAY SKETCH",
+    "startTime": "2026-12-08T18:30:00-08:00",
+    "endTime": "2026-12-08T20:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/livemodelsketch-2026-06-23-2026-10-06-2026-11-03-2026-12-08/",
+    "synopsis": "LIVE MODEL TUESDAY SKETCH\nhosted by Sketchboard Co.\n$15 fee to draw the model\nEvery Tuesday 6:30 to 8:30 PM\nwith live music by Twango\nBring your own materials\nNo Photos Please Respect the Models"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Karaoke",
     "startTime": "2026-12-08T21:30:00-08:00",
     "endTime": "2026-12-09T00:30:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21/2026-12-08/",
     "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "Monthly Trivia Night",
-    "startTime": "2026-12-09T19:00:00-08:00",
-    "endTime": "2026-12-09T21:00:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/monthly-trivia-night-2026-12-09/2026-12-09/",
-    "synopsis": "7-9PM, Free\nThe 2nd Wednesday of every month. Join us for a new monthly trivia night @ Madrone!"
   },
   {
     "theater": "Madrone Art Bar",
@@ -246,6 +222,14 @@
     "endTime": "2026-12-12T03:59:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/josh-gelfand-26/2026-12-11/",
     "synopsis": "6:30pm-8:30pm Josh Gelfand on Piano\nPlaying all the songs from your one friend’s favorite playlist, and some of the ones from yours."
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Hella Cheese",
+    "startTime": "2026-12-11T21:30:00-08:00",
+    "endTime": "2026-12-12T01:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2026-12-11/",
+    "synopsis": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM\nGuarantee your spot!"
   },
   {
     "theater": "Madrone Art Bar",
@@ -309,7 +293,7 @@
     "startTime": "2026-12-16T19:00:00-08:00",
     "endTime": "2026-12-16T23:00:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/macy-blackman-5-2026-12-17/",
-    "synopsis": "7-11pm Come celebrate the holidays early with Macy Blackman on the Piano\nNo Cover\nNew Orleans R&B\nHearing Macy Blackman is like stepping into New Orleans in 1955."
+    "synopsis": "7-11pm\nCome celebrate the holidays early with Macy Blackman & Friends!\nNo Cover\nNew Orleans R&B"
   },
   {
     "theater": "Madrone Art Bar",
@@ -334,6 +318,14 @@
     "endTime": "2026-12-18T20:30:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/twang-peaks-4/2026-12-18/",
     "synopsis": "Bluegrass, Swing & other S$*t\n6:30-8:30pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "WILD CARD",
+    "startTime": "2026-12-18T21:00:00-08:00",
+    "endTime": "2026-12-18T23:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/wild-card-2026-04-17-2026-12-18/",
+    "synopsis": "Ante up! DJs King Most and White Mike host a night of drinks and dancing, dealing out your favorite hip hop, funk and dance jams—including some unexpected gems. Music starts at 9pm. $10 cover at 9:30pm / 21 & up w/ID"
   },
   {
     "theater": "Madrone Art Bar",
@@ -374,6 +366,14 @@
     "endTime": "2026-12-22T20:30:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/twango-7/2026-12-22/",
     "synopsis": "6:30 to 8:30 PM\nLive music by Twango"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Karaoke",
+    "startTime": "2026-12-22T21:30:00-08:00",
+    "endTime": "2026-12-23T00:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2026-12-22/",
+    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
   },
   {
     "theater": "Madrone Art Bar",
@@ -433,6 +433,14 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "Karaoke",
+    "startTime": "2026-12-29T21:30:00-08:00",
+    "endTime": "2026-12-30T00:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2026-12-29/",
+    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Madrone Presents Fillmore Sessions",
     "startTime": "2026-12-30T18:30:00-08:00",
     "endTime": "2026-12-30T20:30:00-08:00",
@@ -449,10 +457,10 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "NEW YEAR’S EVE w/ Let’s Go Disco",
+    "title": "NEW YEAR’S EVE 2027 w/ Let’s Go Disco",
     "startTime": "2026-12-31T21:00:00-08:00",
     "endTime": "2027-01-01T02:00:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/new-years-eve/",
-    "synopsis": "NEW YEAR’S EVE\nLet’s Go Disco at Madrone Art Bar in San Francisco!\nWe are ringing in the new year with an extra special Let’s Go Disco party at Madrone.\nCountdown. Party Favors. Dance. Say goodbye to 2026 under the disco bomb!\nHouse – Disco – Underground – all night long\nLimited presale tickets. Early arrival recommended. Be yourself. Dress to dance.\nDoors @ 8pm $20 presale $25 at the door\nMotel Club presents\nLet’s Go Disco NYE 2026\nDec 31, supported by Local 500\nMadrone, San Francisco"
+    "synopsis": "NEW YEAR’S EVE 2027\nLet’s Go Disco in San Francisco!\nEnding the year with a bang. Dec 31 we ring in the new year under the disco bomb at Madrone.\nDisco, House and Underground jammers all night long. Countdown, Party Favors and Surprises…\nLimited presale tickets.\nEarly arrival recommended.\nBe yourself. Dress to dance. Prep to Sweat.\nmotel club presents\nLet’s Go Disco\nNEW YEAR’S EVE 2027\nDec 31\nmadrone\nSan Francisco\ndoors 8pm\n$20 presale $25 at door"
   }
 ]
