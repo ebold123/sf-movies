@@ -33,14 +33,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Let&#8217;s Go Disco",
-    "startTime": "2027-03-27T21:30:00-07:00",
-    "endTime": "2027-03-28T01:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/lets-go-disco-8-2026-01-24-2026-02-28-2026-03-28-2026-04-25-2026-07-25-2026-11-28-2027-01-23/2027-03-27/",
-    "synopsis": "Let’s Go Disco in San Francisco 🌈 🪩\nEarly arrival recommended.\nBe yourself. Dress to dance.\nmotel club presents\nLet’s Go Disco\nMadrone Art Bar\n$10 9:30pm\n \n@motel.club\n@madroneartbar"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "Motown on Mondays",
     "startTime": "2027-03-01T19:00:00-08:00",
     "endTime": "2027-03-02T01:30:00-08:00",
@@ -390,6 +382,14 @@
     "endTime": "2027-03-27T21:00:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/garage-oclock-rock/2027-03-27/",
     "synopsis": "Garage O’Clock Rock with DJ Scooter Stalin and DJ Grooves McFard spinning 80s, reggae, rocksteady, surf, Hawaiian, oldies, and garage. 6 – 9pm NO COVER"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Let&#8217;s Go Disco",
+    "startTime": "2027-03-27T21:30:00-07:00",
+    "endTime": "2027-03-28T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/lets-go-disco-8-2026-01-24-2026-02-28-2026-03-28-2026-04-25-2026-07-25-2026-11-28-2027-01-23/2027-03-27/",
+    "synopsis": "Let’s Go Disco in San Francisco 🌈 🪩\nEarly arrival recommended.\nBe yourself. Dress to dance.\nmotel club presents\nLet’s Go Disco\nMadrone Art Bar\n$10 9:30pm\n \n@motel.club\n@madroneartbar"
   },
   {
     "theater": "Madrone Art Bar",
