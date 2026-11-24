@@ -1,6 +1,14 @@
 [
   {
     "theater": "Madrone Art Bar",
+    "title": "Let&#8217;s Go Disco",
+    "startTime": "2027-05-22T21:30:00-07:00",
+    "endTime": "2027-05-23T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/lets-go-disco-8-2026-01-24-2026-02-28-2026-03-28-2026-04-25-2026-07-25-2026-11-28-2027-01-23/2027-05-22/",
+    "synopsis": "Let’s Go Disco in San Francisco 🌈 🪩\nEarly arrival recommended.\nBe yourself. Dress to dance.\nmotel club presents\nLet’s Go Disco\nMadrone Art Bar\n$10 9:30pm\n \n@motel.club\n@madroneartbar"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Madrone x Gamescape: Monthly Game Night",
     "startTime": "2027-05-01T16:00:00-07:00",
     "endTime": "2027-05-01T19:00:00-07:00",
@@ -289,10 +297,26 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Let&#8217;s Go Disco",
-    "startTime": "2027-05-22T21:30:00-07:00",
-    "endTime": "2027-05-23T01:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/lets-go-disco-8-2026-01-24-2026-02-28-2026-03-28-2026-04-25-2026-07-25-2026-11-28-2026-12-26/2027-05-22/",
-    "synopsis": "Let’s Go Disco in San Francisco 🌈 🪩\nEarly arrival recommended.\nBe yourself. Dress to dance.\nmotel club presents\nLet’s Go Disco\nMadrone Art Bar\n$10 9:30pm\n \n@motel.club\n@madroneartbar"
+    "title": "Thick &#038; Tired (A Drag Show)",
+    "startTime": "2027-05-23T18:00:00-07:00",
+    "endTime": "2027-05-23T20:00:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/drag-show-madrone-x-oasis-arts-2026-11-22-2027-02-28/2027-05-23/",
+    "synopsis": "Doors at 5pm, Show at 6pm\nAre you drained by life these days? 🥵 Are you a hottie looking for a little escape with your community? 👯‍♀️ We feel you, diva! 🙋‍♀️ Come enjoy some drag, drinks, and dancing at Thick & Tired: making Sunday Funday both curvaceous and salacious! 🍑\nHosted in collaboration with Madrone Art Bar and Oasis Arts, Thick & Tired is the brainchild of Ali Scat and Glamputee, two artists and activists all too familiar with the need to kick back with their people to catch a break and recharge. With their powers combined, they’ll bring you lineups of bodacious talent and a wide range of performance styles…all early enough to get you home at a reasonable time for the week ahead.\n💰Suggested donation: $10\nFeaturing:\n🍑New guest performers every month!\nHosted and Produced by:\n😴Ali Scat @ali.scat.meow\n😴Glamputee @glamputee\nAccess Features: Madrone is an ADA-compliant venue. More info about access features can be found on the Madrone Art Bar website. With specific questions, please reach out to the organizers via DMs. Masking is encouraged."
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "SUNDAY B3 SESSIONS",
+    "startTime": "2027-05-23T21:00:00-07:00",
+    "endTime": "2027-05-23T21:00:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/spikes-open-mic-sunday-b3-sessions-2025-11-23/2027-05-23/",
+    "synopsis": "Sunday B3 Sessions Hosted by Adam Shulman and Mike Olmos\nSwinging soul jazz with a jam session to follow\n9pm-Close\n \nNo Cover"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Motown on Mondays",
+    "startTime": "2027-05-24T19:00:00-07:00",
+    "endTime": "2027-05-25T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/motown-on-mondays-79-2025-12-01-2026-04-27/2027-05-24/",
+    "synopsis": "It’s only Monday if you treat it like one! DJ Gordo Cabeza and weekly guests play originals, exclusive remixes and close relatives of your favorite Motown songs. The most talked about night in town! Starting at 7pm. Doors 4pm – 2am / 21 & up w/ID $5 cover after 8pm"
   }
 ]

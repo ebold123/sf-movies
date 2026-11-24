@@ -19,6 +19,18 @@
   },
   {
     "theater": "The Warfield",
+    "title": "ADÉLA",
+    "startTime": "2027-04-13T20:00:00-07:00",
+    "sourceUrl": "https://www.thewarfieldtheatre.com/events/detail/1718691"
+  },
+  {
+    "theater": "The Warfield",
+    "title": "ADÉLA",
+    "startTime": "2027-04-14T20:00:00-07:00",
+    "sourceUrl": "https://www.thewarfieldtheatre.com/events/detail/1718712"
+  },
+  {
+    "theater": "The Warfield",
     "title": "The Warning",
     "startTime": "2027-04-20T20:00:00-07:00",
     "sourceUrl": "https://www.thewarfieldtheatre.com/events/detail/1608434",
