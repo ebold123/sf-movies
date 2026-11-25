@@ -1,6 +1,12 @@
 [
   {
     "theater": "The Independent",
+    "title": "Lazer Dim 700",
+    "startTime": "2026-12-07T20:00:00-08:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/lazer-dim-700/"
+  },
+  {
+    "theater": "The Independent",
     "title": "The Buttertones",
     "startTime": "2026-12-02T20:00:00-08:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/the-buttertones/",
@@ -33,12 +39,6 @@
     "startTime": "2026-12-06T20:00:00-08:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/fireworks/",
     "synopsis": "with Stateside, Holy Blade"
-  },
-  {
-    "theater": "The Independent",
-    "title": "Lazer Dim 700",
-    "startTime": "2026-12-07T20:00:00-08:00",
-    "sourceUrl": "https://www.theindependentsf.com/tm-event/lazer-dim-700/"
   },
   {
     "theater": "The Independent",
