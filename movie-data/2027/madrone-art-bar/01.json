@@ -41,14 +41,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Brazilian Wax",
-    "startTime": "2027-01-07T18:00:00-08:00",
-    "endTime": "2027-01-07T21:00:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/brazilian-wax-2-2026-02-11-2026-07-08-2026-11-05-2027-01-07/2027-01-07/",
-    "synopsis": "BRAZILIAN VINYL SESSIONS\nw/ DJ CARIOCA & DJ FLORA\nTropical Grooves and Rare Tracks\n6:00 – 9:00pm"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "Max Cowan",
     "startTime": "2027-01-01T04:00:00-08:00",
     "endTime": "2027-01-02T03:59:00-08:00",
@@ -134,6 +126,14 @@
     "endTime": "2027-01-07T00:30:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-06/",
     "synopsis": "9:30pm-12:30am\nMore details to come!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Brazilian Wax",
+    "startTime": "2027-01-07T18:00:00-08:00",
+    "endTime": "2027-01-07T21:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/brazilian-wax-2-2026-02-11-2026-07-08-2026-11-05-2027-01-07/2027-01-07/",
+    "synopsis": "BRAZILIAN VINYL SESSIONS\nw/ DJ CARIOCA & DJ FLORA\nTropical Grooves and Rare Tracks\n6:00 – 9:00pm"
   },
   {
     "theater": "Madrone Art Bar",
