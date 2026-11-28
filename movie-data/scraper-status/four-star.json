@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-11-27T22:05:06.639Z",
+  "generatedAt": "2026-11-28T21:01:39.262Z",
   "status": "discrepancies",
   "report": {
     "matched": 1,
@@ -40,6 +40,10 @@
       {
         "title": "LIVE MUSIC: Robber Robber, Bloodsports (Presented by THROWIN' BO'S)",
         "startTime": "2026-12-16T20:00:00-08:00"
+      },
+      {
+        "title": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Acoustic Duo), R.E. Seraphin",
+        "startTime": "2026-12-17T20:00:00-08:00"
       },
       {
         "title": "LIVE MUSIC: Angela Autumn, Abbie McAllister (Presented by THROWIN' BO'S)",
