@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-11-29T21:21:25.505Z",
+  "generatedAt": "2026-12-01T03:57:10.395Z",
   "status": "discrepancies",
   "report": {
     "matched": 0,
@@ -65,8 +65,20 @@
     ],
     "scenefOnly": [
       {
+        "title": "Castration Movie iii.ii: Junior Ghosts",
+        "startTime": "2026-12-05T15:15:00-08:00"
+      },
+      {
         "title": "Castration Movie ⅗ Year of the Hyaena",
         "startTime": "2026-12-05T18:30:00-08:00"
+      },
+      {
+        "title": "Castration Movie iii.ii: Junior Ghosts",
+        "startTime": "2026-12-06T12:30:00-08:00"
+      },
+      {
+        "title": "Orfeo",
+        "startTime": "2026-12-06T15:30:00-08:00"
       },
       {
         "title": "The Thin Man",
@@ -75,6 +87,14 @@
       {
         "title": "The Chinese Feast",
         "startTime": "2026-12-10T19:30:00-08:00"
+      },
+      {
+        "title": "Dark Entries presents: An Evening with JD Slater",
+        "startTime": "2026-12-11T19:30:00-08:00"
+      },
+      {
+        "title": "Orfeo",
+        "startTime": "2026-12-12T12:30:00-08:00"
       },
       {
         "title": "Dazed and Confused",
@@ -96,7 +116,7 @@
     "collapsedDuplicates": 0,
     "excluded": {
       "ours": 3,
-      "scenef": 4
+      "scenef": 0
     }
   }
 }

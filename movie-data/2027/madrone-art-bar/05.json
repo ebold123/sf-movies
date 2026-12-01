@@ -1,6 +1,46 @@
 [
   {
     "theater": "Madrone Art Bar",
+    "title": "Karaoke",
+    "startTime": "2027-05-04T21:30:00-07:00",
+    "endTime": "2027-05-05T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2027-01-05/2027-05-04/",
+    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Brazilian Disco",
+    "startTime": "2027-05-06T21:30:00-07:00",
+    "endTime": "2027-05-07T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/brazilian-disco-7-2026-11-05-2027-01-07/2027-05-06/",
+    "synopsis": "Brazilian Disco\nDJ Veesh spinning Vintage Brazilian Disco, Funk, Samba & Soul beats to die for.\nJoin us at Madrone, Let’s Keep it Rio!\nNO COVER\n9:30pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Karaoke",
+    "startTime": "2027-05-11T21:30:00-07:00",
+    "endTime": "2027-05-12T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2027-01-05/2027-05-11/",
+    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Karaoke",
+    "startTime": "2027-05-18T21:30:00-07:00",
+    "endTime": "2027-05-19T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2027-01-05/2027-05-18/",
+    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Karaoke",
+    "startTime": "2027-05-25T21:30:00-07:00",
+    "endTime": "2027-05-26T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2027-01-05/2027-05-25/",
+    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Madrone x Gamescape: Monthly Game Night",
     "startTime": "2027-05-01T16:00:00-07:00",
     "endTime": "2027-05-01T19:00:00-07:00",
@@ -41,14 +81,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Karaoke",
-    "startTime": "2027-05-04T21:30:00-07:00",
-    "endTime": "2027-05-05T00:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21/2027-05-04/",
-    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "Big Brain",
     "startTime": "2027-05-05T18:30:00-07:00",
     "endTime": "2027-05-05T20:30:00-07:00",
@@ -70,14 +102,6 @@
     "endTime": "2027-05-06T21:00:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/brazilian-wax-2-2026-02-11-2026-07-08-2026-11-05-2027-01-07/2027-05-06/",
     "synopsis": "BRAZILIAN VINYL SESSIONS\nw/ DJ CARIOCA & DJ FLORA\nTropical Grooves and Rare Tracks\n6:00 – 9:00pm"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "Brazilian Disco",
-    "startTime": "2027-05-06T21:30:00-07:00",
-    "endTime": "2027-05-07T01:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/brazilian-disco-7-2026-11-05-2026-12-03/2027-05-06/",
-    "synopsis": "Brazilian Disco\nDJ Veesh spinning Vintage Brazilian Disco, Funk, Samba & Soul beats to die for.\nJoin us at Madrone, Let’s Keep it Rio!\nNO COVER\n9:30pm"
   },
   {
     "theater": "Madrone Art Bar",
@@ -134,14 +158,6 @@
     "endTime": "2027-05-11T20:30:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/livemodelsketch-2026-06-23-2026-10-06-2026-11-03/2027-05-11/",
     "synopsis": "LIVE MODEL TUESDAY SKETCH\nhosted by Sketchboard Co.\n$15 fee to draw the model\nEvery Tuesday 6:30 to 8:30 PM\nwith live music by Twango\nBring your own materials\nNo Photos Please Respect the Models"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "Karaoke",
-    "startTime": "2027-05-11T21:30:00-07:00",
-    "endTime": "2027-05-12T00:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21/2027-05-11/",
-    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
   },
   {
     "theater": "Madrone Art Bar",
@@ -233,14 +249,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Karaoke",
-    "startTime": "2027-05-18T21:30:00-07:00",
-    "endTime": "2027-05-19T00:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21/2027-05-18/",
-    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "MADRONE OPEN DECKS",
     "startTime": "2027-05-19T21:30:00-07:00",
     "endTime": "2027-05-20T00:30:00-07:00",
@@ -329,14 +337,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Karaoke",
-    "startTime": "2027-05-25T21:30:00-07:00",
-    "endTime": "2027-05-26T00:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21/2027-05-25/",
-    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "MADRONE OPEN DECKS",
     "startTime": "2027-05-26T21:30:00-07:00",
     "endTime": "2027-05-27T00:30:00-07:00",
@@ -366,5 +366,37 @@
     "endTime": "2027-05-29T01:30:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/i-heart-the-90s-2025-11-28-2026-03-27-2026-09-25-2027-01-22/2027-05-28/",
     "synopsis": "DJs Samala, Mr. Grant, N Such, Mama K and Sonny Phono rocking hip hop, dance, alternative, grunge, reggae, etc. VJ Teo with the live visual mixing of 90s music video classics and beyond. SF’s Original 90s Dance Party\nMusic starts at 9pm. $10 at 9:30pm / 21 & up w/ID"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "RUDY CANT FAIL W/ CATHY 2 TONE",
+    "startTime": "2027-05-29T18:00:00-07:00",
+    "endTime": "2027-05-29T21:00:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/rudy-cant-fail-w-cathy-2-tone-3/2027-05-29/",
+    "synopsis": "Five Saturdays means Rudy Can’t Fail @ Madrone Art Bar! Join Cathy 2-Tone & special guests as they spin the tunes that you want to groove to- 6pm to 9pm! Joe wants YOU to be there! No Cover"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "The No Theme Super Dance Jam",
+    "startTime": "2027-05-29T21:30:00-07:00",
+    "endTime": "2027-05-29T23:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/the-no-theme-super-dance-jam-2025-11-29-2026-05-30-2027-01-30/2027-05-29/",
+    "synopsis": "The No Theme Super Dance Jam\nWITH DJ SONNY PHONO\n9:30pm-2am\n$10 Cover"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "SUNDAY B3 SESSIONS",
+    "startTime": "2027-05-30T21:00:00-07:00",
+    "endTime": "2027-05-30T21:00:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/spikes-open-mic-sunday-b3-sessions-2025-11-23/2027-05-30/",
+    "synopsis": "Sunday B3 Sessions Hosted by Adam Shulman and Mike Olmos\nSwinging soul jazz with a jam session to follow\n9pm-Close\n \nNo Cover"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Motown on Mondays",
+    "startTime": "2027-05-31T19:00:00-07:00",
+    "endTime": "2027-06-01T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/motown-on-mondays-79-2025-12-01-2026-04-27/2027-05-31/",
+    "synopsis": "It’s only Monday if you treat it like one! DJ Gordo Cabeza and weekly guests play originals, exclusive remixes and close relatives of your favorite Motown songs. The most talked about night in town! Starting at 7pm. Doors 4pm – 2am / 21 & up w/ID $5 cover after 8pm"
   }
 ]
