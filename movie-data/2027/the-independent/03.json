@@ -41,16 +41,16 @@
   },
   {
     "theater": "The Independent",
-    "title": "Temper City",
-    "startTime": "2027-03-09T20:00:00-08:00",
-    "sourceUrl": "https://www.theindependentsf.com/tm-event/temper-city/"
-  },
-  {
-    "theater": "The Independent",
     "title": "strongboi – MOVED TO CASTRO THEATRE",
     "startTime": "2027-03-09T20:00:00-08:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/strongboi/",
     "synopsis": "with Salami Rose Joe Louis"
+  },
+  {
+    "theater": "The Independent",
+    "title": "Temper City",
+    "startTime": "2027-03-09T20:00:00-08:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/temper-city/"
   },
   {
     "theater": "The Independent",
@@ -82,6 +82,12 @@
     "title": "sophia stel",
     "startTime": "2027-03-16T20:00:00-07:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/sophia-stel/"
+  },
+  {
+    "theater": "The Independent",
+    "title": "Electric Feels",
+    "startTime": "2027-03-20T21:00:00-07:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/electric-feels-5/"
   },
   {
     "theater": "The Independent",

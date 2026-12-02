@@ -7,8 +7,20 @@
   },
   {
     "theater": "The Warfield",
+    "title": "elbow - Asleep In The Back 25th Anniversary Tour",
+    "startTime": "2027-05-14T20:00:00-07:00",
+    "sourceUrl": "https://www.thewarfieldtheatre.com/events/detail/1716606"
+  },
+  {
+    "theater": "The Warfield",
     "title": "Valery Meladze",
     "startTime": "2027-05-16T20:00:00-07:00",
     "sourceUrl": "https://www.thewarfieldtheatre.com/events/detail/1378832"
+  },
+  {
+    "theater": "The Warfield",
+    "title": "Haute & Freddy",
+    "startTime": "2027-05-23T20:00:00-07:00",
+    "sourceUrl": "https://www.thewarfieldtheatre.com/events/detail/1723556"
   }
 ]
