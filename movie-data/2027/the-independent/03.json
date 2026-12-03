@@ -54,6 +54,13 @@
   },
   {
     "theater": "The Independent",
+    "title": "Beach Weather",
+    "startTime": "2027-03-10T20:00:00-08:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/beach-weather/",
+    "synopsis": "with Little Image, Kid Sistr"
+  },
+  {
+    "theater": "The Independent",
     "title": "SML",
     "startTime": "2027-03-11T20:00:00-08:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/sml/"

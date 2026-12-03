@@ -68,6 +68,12 @@
   },
   {
     "theater": "The Independent",
+    "title": "Empress Of",
+    "startTime": "2027-02-18T20:00:00-08:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/empress-of/"
+  },
+  {
+    "theater": "The Independent",
     "title": "Fink",
     "startTime": "2027-02-19T21:00:00-08:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/fink/",

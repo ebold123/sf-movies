@@ -14,6 +14,12 @@
   },
   {
     "theater": "Great American Music Hall",
+    "title": "ZORN / MEDESKI / LOMBARDO \"Awakening Ground\" *Matinee*",
+    "startTime": "2027-03-14T16:30:00-07:00",
+    "sourceUrl": "https://wl.seetickets.us/event/zorn-medeski-lombardo-awakening-ground-matinee/694421?afflky=GreatAmericanMusicHall"
+  },
+  {
+    "theater": "Great American Music Hall",
     "title": "Noah Gundersen: Rites of Spring Tour - Spring 2027",
     "startTime": "2027-03-16T20:00:00-07:00",
     "sourceUrl": "https://wl.seetickets.us/event/noah-gundersen-rites-of-spring-tour-spring-2027/709838?afflky=GreatAmericanMusicHall",
@@ -24,7 +30,7 @@
     "title": "Nile, Coroner",
     "startTime": "2027-03-18T18:30:00-07:00",
     "sourceUrl": "https://wl.seetickets.us/event/nile-coroner/704954?afflky=GreatAmericanMusicHall",
-    "synopsis": "with Syn Abscene"
+    "synopsis": "with  SLACKJAW, Syn Abscene"
   },
   {
     "theater": "Great American Music Hall",
@@ -55,5 +61,11 @@
     "title": "Ali Amran",
     "startTime": "2027-03-28T18:00:00-07:00",
     "sourceUrl": "https://wl.seetickets.us/event/ali-amran/700561?afflky=GreatAmericanMusicHall"
+  },
+  {
+    "theater": "Great American Music Hall",
+    "title": "Helen",
+    "startTime": "2027-03-29T20:00:00-07:00",
+    "sourceUrl": "https://wl.seetickets.us/event/helen/713059?afflky=GreatAmericanMusicHall"
   }
 ]

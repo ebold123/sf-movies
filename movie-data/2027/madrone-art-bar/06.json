@@ -30,5 +30,21 @@
     "endTime": "2027-06-03T00:30:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-02/",
     "synopsis": "9:30pm-12:30am\nMore details to come!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Brazilian Wax",
+    "startTime": "2027-06-03T18:00:00-07:00",
+    "endTime": "2027-06-03T21:00:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/brazilian-wax-2-2026-02-11-2026-07-08-2026-11-05-2027-01-07/2027-06-03/",
+    "synopsis": "BRAZILIAN VINYL SESSIONS\nw/ DJ CARIOCA & DJ FLORA\nTropical Grooves and Rare Tracks\n6:00 – 9:00pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Brazilian Disco",
+    "startTime": "2027-06-03T21:30:00-07:00",
+    "endTime": "2027-06-04T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/brazilian-disco-7-2026-11-05-2027-01-07/2027-06-03/",
+    "synopsis": "Brazilian Disco\nDJ Veesh spinning Vintage Brazilian Disco, Funk, Samba & Soul beats to die for.\nJoin us at Madrone, Let’s Keep it Rio!\nNO COVER\n9:30pm"
   }
 ]
