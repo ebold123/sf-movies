@@ -1,17 +1,12 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-04T21:31:41.488Z",
+  "generatedAt": "2026-12-05T21:20:32.148Z",
   "status": "discrepancies",
   "report": {
     "matched": 1,
     "timeMismatches": [],
     "titleMismatches": [
-      {
-        "startTime": "2026-12-04T20:00:00-08:00",
-        "ourTitle": "LIVE MUSIC: The Crooked Jades (10th Album Release Show)",
-        "scenefTitle": "LIVE MUSIC: Crooked Jades (10th Album Release)"
-      },
       {
         "startTime": "2026-12-06T20:00:00-08:00",
         "ourTitle": "LIVE MUSIC: Stephen Steinbrink (Record Release), April Magazine, ersa",
@@ -59,18 +54,6 @@
       }
     ],
     "scenefOnly": [
-      {
-        "title": "Zi",
-        "startTime": "2026-12-05T12:30:00-08:00"
-      },
-      {
-        "title": "Castration Movie iii.ii: Junior Ghosts",
-        "startTime": "2026-12-05T15:15:00-08:00"
-      },
-      {
-        "title": "Castration Movie ⅗ Year of the Hyaena",
-        "startTime": "2026-12-05T18:30:00-08:00"
-      },
       {
         "title": "Castration Movie iii.ii: Junior Ghosts",
         "startTime": "2026-12-06T12:30:00-08:00"
@@ -227,7 +210,7 @@
     "collapsedDuplicates": 0,
     "excluded": {
       "ours": 3,
-      "scenef": 0
+      "scenef": 3
     }
   }
 }
