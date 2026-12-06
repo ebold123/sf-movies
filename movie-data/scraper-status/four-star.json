@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-05T21:20:32.148Z",
+  "generatedAt": "2026-12-06T21:21:31.576Z",
   "status": "discrepancies",
   "report": {
     "matched": 1,
@@ -210,7 +210,7 @@
     "collapsedDuplicates": 0,
     "excluded": {
       "ours": 3,
-      "scenef": 3
+      "scenef": 0
     }
   }
 }
