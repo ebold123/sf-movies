@@ -1,20 +1,15 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-06T21:21:31.576Z",
+  "generatedAt": "2026-12-08T03:02:10.703Z",
   "status": "discrepancies",
   "report": {
     "matched": 1,
     "timeMismatches": [],
     "titleMismatches": [
       {
-        "startTime": "2026-12-06T20:00:00-08:00",
-        "ourTitle": "LIVE MUSIC: Stephen Steinbrink (Record Release), April Magazine, ersa",
-        "scenefTitle": "MUSIC: Stephen Steinbrink, April Magazine, ersa"
-      },
-      {
         "startTime": "2026-12-17T20:00:00-08:00",
-        "ourTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Acoustic Duo), R.E. Seraphin",
+        "ourTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Solo), R.E. Seraphin",
         "scenefTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Duo)"
       },
       {
@@ -54,26 +49,6 @@
       }
     ],
     "scenefOnly": [
-      {
-        "title": "Castration Movie iii.ii: Junior Ghosts",
-        "startTime": "2026-12-06T12:30:00-08:00"
-      },
-      {
-        "title": "Orfeo",
-        "startTime": "2026-12-06T15:30:00-08:00"
-      },
-      {
-        "title": "The Thin Man",
-        "startTime": "2026-12-09T19:00:00-08:00"
-      },
-      {
-        "title": "The Chinese Feast",
-        "startTime": "2026-12-10T19:30:00-08:00"
-      },
-      {
-        "title": "Dark Entries presents: An Evening with JD Slater",
-        "startTime": "2026-12-11T19:30:00-08:00"
-      },
       {
         "title": "Orfeo",
         "startTime": "2026-12-12T12:30:00-08:00"
@@ -209,8 +184,8 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 3,
-      "scenef": 0
+      "ours": 4,
+      "scenef": 3
     }
   }
 }
