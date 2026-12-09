@@ -1,6 +1,13 @@
 [
   {
     "theater": "Great American Music Hall",
+    "title": "Nero's Day at Disneyland",
+    "startTime": "2027-02-03T20:00:00-08:00",
+    "sourceUrl": "https://wl.seetickets.us/event/neros-day-at-disneyland/713123?afflky=GreatAmericanMusicHall",
+    "synopsis": "with Switch Angel"
+  },
+  {
+    "theater": "Great American Music Hall",
     "title": "AJJ",
     "startTime": "2027-02-04T20:00:00-08:00",
     "sourceUrl": "https://wl.seetickets.us/event/ajj/701175?afflky=GreatAmericanMusicHall"

@@ -21,6 +21,19 @@
   },
   {
     "theater": "Great American Music Hall",
+    "title": "Yasuaki Shimizu",
+    "startTime": "2027-04-09T20:00:00-07:00",
+    "sourceUrl": "https://wl.seetickets.us/event/yasuaki-shimizu/710876?afflky=GreatAmericanMusicHall"
+  },
+  {
+    "theater": "Great American Music Hall",
+    "title": "Gorilla Biscuits, Terror",
+    "startTime": "2027-04-11T18:30:00-07:00",
+    "sourceUrl": "https://wl.seetickets.us/event/gorilla-biscuits-terror/713228?afflky=GreatAmericanMusicHall",
+    "synopsis": "with Big Boy,  Step 2 This, Stand Tall"
+  },
+  {
+    "theater": "Great American Music Hall",
     "title": "THAO",
     "startTime": "2027-04-15T20:00:00-07:00",
     "sourceUrl": "https://wl.seetickets.us/event/thao/710387?afflky=GreatAmericanMusicHall",

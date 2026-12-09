@@ -1,10 +1,10 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-08T03:02:10.703Z",
+  "generatedAt": "2026-12-09T00:09:50.875Z",
   "status": "discrepancies",
   "report": {
-    "matched": 1,
+    "matched": 2,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -16,6 +16,11 @@
         "startTime": "2026-12-18T20:00:00-08:00",
         "ourTitle": "LIVE MUSIC: Country Risquè, Samantha Henson, Sam Hirst",
         "scenefTitle": "LIVE MUSIC: Country Risque, Samantha Henson & more"
+      },
+      {
+        "startTime": "2027-02-28T20:00:00-08:00",
+        "ourTitle": "LIVE MUSIC: The Breathing Room, Dust Collector, Frank Liptak (Presented by THE LONG ROAD SOCIETY)",
+        "scenefTitle": "LIVE MUSIC: Breathing Room, Dust Collector & more"
       }
     ],
     "oursOnly": [
@@ -46,6 +51,10 @@
       {
         "title": "LIVE MUSIC: BB Wisely (Presented by THROWIN' BO'S)",
         "startTime": "2027-01-27T20:00:00-08:00"
+      },
+      {
+        "title": "LIVE MUSIC: Storefront Church (Presented by THROWIN' BO'S)",
+        "startTime": "2027-02-19T20:00:00-08:00"
       }
     ],
     "scenefOnly": [
@@ -56,6 +65,14 @@
       {
         "title": "Dazed and Confused",
         "startTime": "2026-12-12T14:30:00-08:00"
+      },
+      {
+        "title": "Orfeo",
+        "startTime": "2026-12-13T12:45:00-08:00"
+      },
+      {
+        "title": "Zi",
+        "startTime": "2026-12-13T15:00:00-08:00"
       },
       {
         "title": "Springsteen: Deliver Me from Nowhere",

@@ -81,6 +81,13 @@
   },
   {
     "theater": "The Independent",
+    "title": "Colemine Revue",
+    "startTime": "2027-03-14T20:00:00-07:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/colemine-revue/",
+    "synopsis": "with Kendra Morris, Taylor Williams"
+  },
+  {
+    "theater": "The Independent",
     "title": "sophia stel",
     "startTime": "2027-03-15T20:00:00-07:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/sophia-stel-2/"

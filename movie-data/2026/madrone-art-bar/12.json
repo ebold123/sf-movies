@@ -177,22 +177,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "ITALO FRISCO",
-    "startTime": "2026-12-09T21:30:00-08:00",
-    "endTime": "2026-12-10T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/italo-frisco-4-2025-12-10-2026-09-09-2026-11-11-2026-12-09/",
-    "synopsis": "ITALO FRISCO\n9:30PM NO COVER\nJoin DJ Nino MSK & special guests for ITALO FRISCO, a vinyl-powered fusion of California cool and irresistible Italo Disco & House, every second Wednesday at Madrone Art Bar.\nStep onto the dance floor for a night of retro-fueled, future-forward energy, where West Coast vibes meet the infectious rhythms of Global Disco & House.\nCome be part of the groove—it’s more than music, it’s a movement."
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "SPIKE&#8217;S OPEN MIC",
-    "startTime": "2026-12-13T17:00:00-08:00",
-    "endTime": "2026-12-13T20:00:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/spikes-open-mic-2022-02-13-2022-03-13-2023-01-08-2025-12-14-2026-08-09-2026-12-13/2026-12-13/",
-    "synopsis": "SPIKE’S OPEN MIC. San Francisco’s local music open mic afternoon! Every 2nd Sunday of the month, we welcome local talent for an opportunity to shine. Hosted by Carla Tutu."
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "LIVE MODEL TUESDAY SKETCH",
     "startTime": "2026-12-08T18:30:00-08:00",
     "endTime": "2026-12-08T20:30:00-08:00",
@@ -214,6 +198,14 @@
     "endTime": "2026-12-09T21:00:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/monthly-trivia-night-2026-12-09/",
     "synopsis": "7PM, Free to play\nThe 2nd Wednesday of every month. Join us for a new monthly trivia night @ Madrone!\nExpect a mix of categories, plenty of curveballs, drinks, friendly competition, and prizes. 🤔\n🏆 TEAM CAP & TABLE RESERVATIONS:\nTo keep the game moving, we will be capping it at 16 teams (max 6 players per team).\n• Reserved Tables: We currently only have a few tables left, so please email contactmadrone@gmail.com to reserve your spot!\n• Bar & Standing Spots: Bar stools & standing room are strictly first-come, first-served. Show up early and register your team at the DJ booth before 7PM to lock in a spot!\nRegistration closes once Round 1 starts (no late team additions!)\n📝 THE RULES: OLD SCHOOL.\nNo apps and no phones! Just good old-fashioned brainpower, team debate, and whatever brain cells you’ve got left.\n🍕 OUTSIDE FOOD WELCOME:\nWe’ve got the drinks covered, so swing by Bi-Rite or bring your favorite takeout!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "ITALO FRISCO",
+    "startTime": "2026-12-09T21:30:00-08:00",
+    "endTime": "2026-12-10T00:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/italo-frisco-4-2025-12-10-2026-09-09-2026-11-11-2026-12-09/",
+    "synopsis": "ITALO FRISCO\n9:30PM NO COVER\nJoin DJ Nino MSK & special guests for ITALO FRISCO, a vinyl-powered fusion of California cool and irresistible Italo Disco & House, every second Wednesday at Madrone Art Bar.\nStep onto the dance floor for a night of retro-fueled, future-forward energy, where West Coast vibes meet the infectious rhythms of Global Disco & House.\nCome be part of the groove—it’s more than music, it’s a movement."
   },
   {
     "theater": "Madrone Art Bar",
@@ -262,6 +254,14 @@
     "endTime": "2026-12-13T02:00:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/straighten-it-out-2025-12-13-2026-12-12/",
     "synopsis": "Every 2nd Saturday\nSTRAIGHTEN IT OUT\nMadrone, 500 Divisadero St., SF\n21+ | 9pm-2am | $10 at 9:30PM\nStraight up, we play the jams we love. Whether it’s that song you heard growing up that you know all the words to, or a fresh new track that just dropped last week. We’ll even smack it up, flip it, and remix it on the fly if we’re feeling ourselves… And no genre is safe. If it makes you move, we play it!\nresidents\nPROOF\nANT ONE\nJERRY NICE\n+ special guests\ngenre\nHip-Hop, R&B, Classics, Remixes\nGuarantee your spot!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "SPIKE&#8217;S OPEN MIC",
+    "startTime": "2026-12-13T17:00:00-08:00",
+    "endTime": "2026-12-13T20:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/spikes-open-mic-2022-02-13-2022-03-13-2023-01-08-2025-12-14-2026-08-09-2026-12-13/2026-12-13/",
+    "synopsis": "SPIKE’S OPEN MIC. San Francisco’s local music open mic afternoon! Every 2nd Sunday of the month, we welcome local talent for an opportunity to shine. Hosted by Carla Tutu."
   },
   {
     "theater": "Madrone Art Bar",

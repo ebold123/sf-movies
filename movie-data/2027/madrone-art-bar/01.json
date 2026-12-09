@@ -41,14 +41,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "SPIKE&#8217;S OPEN MIC",
-    "startTime": "2027-01-10T17:00:00-08:00",
-    "endTime": "2027-01-10T20:00:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/spikes-open-mic-2022-02-13-2022-03-13-2023-01-08-2025-12-14-2026-08-09-2026-12-13/2027-01-10/",
-    "synopsis": "SPIKE’S OPEN MIC. San Francisco’s local music open mic afternoon! Every 2nd Sunday of the month, we welcome local talent for an opportunity to shine. Hosted by Carla Tutu."
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "Max Cowan",
     "startTime": "2027-01-01T04:00:00-08:00",
     "endTime": "2027-01-02T03:59:00-08:00",
@@ -182,6 +174,14 @@
     "endTime": "2027-01-09T21:00:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/heavy-sounds-2025-12-13/2027-01-09/",
     "synopsis": "DJ KeyBumps playin’ what the kids need to hear. Spinning all vinyl: Rare Blues, Soul and Rock ‘n Roll.HAPPY HOUR 4 – 7pm ENTERTAINMENT from 7 – 9pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "SPIKE&#8217;S OPEN MIC",
+    "startTime": "2027-01-10T17:00:00-08:00",
+    "endTime": "2027-01-10T20:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/spikes-open-mic-2022-02-13-2022-03-13-2023-01-08-2025-12-14-2026-08-09-2026-12-13/2027-01-10/",
+    "synopsis": "SPIKE’S OPEN MIC. San Francisco’s local music open mic afternoon! Every 2nd Sunday of the month, we welcome local talent for an opportunity to shine. Hosted by Carla Tutu."
   },
   {
     "theater": "Madrone Art Bar",
