@@ -1,10 +1,10 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-09T00:09:50.875Z",
+  "generatedAt": "2026-12-10T04:17:16.049Z",
   "status": "discrepancies",
   "report": {
-    "matched": 2,
+    "matched": 3,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -18,7 +18,7 @@
         "scenefTitle": "LIVE MUSIC: Country Risque, Samantha Henson & more"
       },
       {
-        "startTime": "2027-02-28T20:00:00-08:00",
+        "startTime": "2027-02-28T19:00:00-08:00",
         "ourTitle": "LIVE MUSIC: The Breathing Room, Dust Collector, Frank Liptak (Presented by THE LONG ROAD SOCIETY)",
         "scenefTitle": "LIVE MUSIC: Breathing Room, Dust Collector & more"
       }
@@ -197,6 +197,10 @@
       {
         "title": "A Bronx Tale",
         "startTime": "2027-01-29T19:30:00-08:00"
+      },
+      {
+        "title": "COMEDY: Erik Martini",
+        "startTime": "2027-01-30T19:00:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
