@@ -1,6 +1,14 @@
 [
   {
     "theater": "Madrone Art Bar",
+    "title": "Pop Life",
+    "startTime": "2027-06-05T21:00:00-07:00",
+    "endTime": "2027-06-06T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/pop-life-2027-02-06/2027-06-05/",
+    "synopsis": "Have fun with your friends at POP LIFE – the music video party. Every first Saturday of the month!\nDisco, Soul, Top 40 Pop Hits, Party Anthems, Hip-Hop, One Hit Wonders, Guilty Pleasures, and more\n$10 at the door / 9pm-1:45am / 21+ / no dress code, dress how ya like!"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "LIVE MODEL TUESDAY SKETCH",
     "startTime": "2027-06-01T18:30:00-07:00",
     "endTime": "2027-06-01T20:30:00-07:00",
@@ -65,14 +73,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Pop Life",
-    "startTime": "2027-06-05T21:00:00-07:00",
-    "endTime": "2027-06-06T01:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/pop-life-2027-01-02/2027-06-05/",
-    "synopsis": "Have fun with your friends at POP LIFE – the music video party. Every first Saturday of the month!\nDisco, Soul, Top 40 Pop Hits, Party Anthems, Hip-Hop, One Hit Wonders, Guilty Pleasures, and more\n$10 at the door / 9pm-1:45am / 21+ / no dress code, dress how ya like!"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "SUNDAY B3 SESSIONS",
     "startTime": "2027-06-06T21:00:00-07:00",
     "endTime": "2027-06-06T21:00:00-07:00",
@@ -126,5 +126,21 @@
     "endTime": "2027-06-11T00:30:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/sonamo-italian-funk-16-2026-08-13-2027-01-14/2027-06-10/",
     "synopsis": "SONAMÓ – Italian Funk is a San Francisco Bay Area band that delivers a dynamic, passionate blend of melodies via hefty doses of funk and acid jazz.\nTo describe the sound of the band: if Sting and Jamiroquai had a lovechild they would name it Sonamó, and it would be eclectic and open-minded- just like the group’s home base…the City by the Bay. $5 / Music at 9:30pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Josh Gelfand",
+    "startTime": "2027-06-11T04:00:00-07:00",
+    "endTime": "2027-06-12T03:59:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/josh-gelfand-26/2027-06-11/",
+    "synopsis": "6:30pm-8:30pm Josh Gelfand on Piano\nPlaying all the songs from your one friend’s favorite playlist, and some of the ones from yours."
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Hella Cheese",
+    "startTime": "2027-06-11T21:30:00-07:00",
+    "endTime": "2027-06-12T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2027-01-08/2027-06-11/",
+    "synopsis": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM"
   }
 ]

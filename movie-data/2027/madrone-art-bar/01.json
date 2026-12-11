@@ -41,6 +41,38 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "Pop Life",
+    "startTime": "2027-01-02T21:00:00-08:00",
+    "endTime": "2027-01-03T01:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/pop-life-2027-01-02/",
+    "synopsis": "Have fun with your friends at POP LIFE – the music video party. Every first Saturday of the month!\nDisco, Soul, Top 40 Pop Hits, Party Anthems, Hip-Hop, One Hit Wonders, Guilty Pleasures, and more\n$10 at the door / 9pm-1:45am / 21+ / no dress code, dress how ya like!\nGuarantee your spot!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "STRAIGHTEN IT OUT",
+    "startTime": "2027-01-09T04:00:00-08:00",
+    "endTime": "2027-01-10T03:59:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/straighten-it-out-2025-12-13-2027-01-09/2027-01-09/",
+    "synopsis": "Every 2nd Saturday\nSTRAIGHTEN IT OUT\nMadrone, 500 Divisadero St., SF\n21+ | 9pm-2am | $10 at 9:30PM\nStraight up, we play the jams we love. Whether it’s that song you heard growing up that you know all the words to, or a fresh new track that just dropped last week. We’ll even smack it up, flip it, and remix it on the fly if we’re feeling ourselves… And no genre is safe. If it makes you move, we play it!\nresidents\nPROOF\nANT ONE\nJERRY NICE\n+ special guests\ngenre\nHip-Hop, R&B, Classics, Remixes"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "2-Step THURSDAY with VEOTIS",
+    "startTime": "2027-01-14T21:30:00-08:00",
+    "endTime": "2027-01-15T00:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/2-step-thursday-with-veotis-2-2026-09-10-2027-01-14/",
+    "synopsis": "2-Step THURSDAY with VEOTIS\nSoul, Jazz, and Funk\nLive Music starts at 9:30pm\nNo Cover"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "The No Theme Super Dance Jam",
+    "startTime": "2027-01-30T21:30:00-08:00",
+    "endTime": "2027-01-30T23:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/the-no-theme-super-dance-jam-2025-11-29-2026-05-30-2027-01-30/",
+    "synopsis": "The No Theme Super Dance Jam\nWITH DJ SONNY PHONO\n9:30pm-2am\n$10 Cover"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Max Cowan",
     "startTime": "2027-01-01T04:00:00-08:00",
     "endTime": "2027-01-02T03:59:00-08:00",
@@ -62,14 +94,6 @@
     "endTime": "2027-01-02T19:00:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/madrone-x-gamescape-monthly-game-night-2026-11-07-2027-01-02/2027-01-02/",
     "synopsis": "Join us for our monthly Game Night with Gamescape! 🎲♟️\nCome solo or bring friends and choose from a mix of party games, strategy games, chess, puzzles, and more. The Gamescape crew will be on hand to help you find a game and get started.\nFree, 21+, and outside food is welcome!\n1st Saturdays of the month // 4–7 PM at Madrone Art Bar"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "Pop Life",
-    "startTime": "2027-01-02T21:00:00-08:00",
-    "endTime": "2027-01-03T01:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/pop-life-2027-01-02/2027-01-02/",
-    "synopsis": "Have fun with your friends at POP LIFE – the music video party. Every first Saturday of the month!\nDisco, Soul, Top 40 Pop Hits, Party Anthems, Hip-Hop, One Hit Wonders, Guilty Pleasures, and more\n$10 at the door / 9pm-1:45am / 21+ / no dress code, dress how ya like!"
   },
   {
     "theater": "Madrone Art Bar",
@@ -161,14 +185,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "STRAIGHTEN IT OUT",
-    "startTime": "2027-01-09T04:00:00-08:00",
-    "endTime": "2027-01-10T03:59:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/straighten-it-out-2025-12-13/2027-01-09/",
-    "synopsis": "Every 2nd Saturday\nSTRAIGHTEN IT OUT\nMadrone, 500 Divisadero St., SF\n21+ | 9pm-2am | $10 at 9:30PM\nStraight up, we play the jams we love. Whether it’s that song you heard growing up that you know all the words to, or a fresh new track that just dropped last week. We’ll even smack it up, flip it, and remix it on the fly if we’re feeling ourselves… And no genre is safe. If it makes you move, we play it!\nresidents\nPROOF\nANT ONE\nJERRY NICE\n+ special guests\ngenre\nHip-Hop, R&B, Classics, Remixes"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "HEAVY SOUNDS",
     "startTime": "2027-01-09T19:00:00-08:00",
     "endTime": "2027-01-09T21:00:00-08:00",
@@ -233,19 +249,19 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "ARTVENT Holiday Art Show &#8211; Closing Reception",
+    "startTime": "2027-01-14T18:00:00-08:00",
+    "endTime": "2027-01-14T20:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/artvent-holiday-art-show-closing-reception/",
+    "synopsis": "Join us to celebrate the closing of ARTVENT 2026, our 3rd annual Advent-style holiday group exhibition!\n\n\n\nThroughout December, 25 Bay Area artists filled our main wall, and this is your final chance to see all 25 original works hanging together before the show comes down. Stop by for a drink, mingle with the participating artists, and take home a piece of local art to kick off the new year.\nInterested in purchasing a piece? Contact the artist directly or email contactmadrone@gmail.com.\n\n\n\n25 spots for participating artists: Alaïa, Melan Allen, Nathaniel J. Bice, Rachel Dillman, Brian Estill, Elena Godina, Fuzz E Grant, Timothy Guan, Andrew Huang, Orlie Kapitulnik, Suzy Kopf, Sarah Maloney, Eli The Man, Dewi Manuel, Midori, Elaine Nguyen, Liza Parinova, Wensley Pasion, Marcy Petit, Desirée Pfeiffer, Sam Snell, Zoe Spikerman, Taylor Stoneman, Kathryn Vercillo, Jesse Walton\nThe typical Advent Calendar is used to count down the days of Advent before Christmas. The word “Advent” means the arrival of something, usually referring to the arrival of Jesus. For this art show, the Advent comes in the shape of art.\nWe have prepared our main wall with 25 dispersed and delineated squares of various sizes. Each square/rectangle will represent the windows, doors, or pockets of a typical Advent calendar.\nThere are 25 participating artists; each artist was randomly given a number between 1 and 25. Number 1 will hang their work on December 1st. Number 2 will hang their work on December 2nd, and each day we will hang one work, with a culmination on December 23rd, where we will hang 23, 24, and 25. The work will stay hung and appreciated in its entirety until January 15th."
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Kitten on The Keys",
     "startTime": "2027-01-14T18:30:00-08:00",
     "endTime": "2027-01-14T20:30:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/kitten-on-the-keys-7-2025-12-11-2026-07-09/2027-01-14/",
     "synopsis": "Happy Hour Entertainment 6:30-8:30PM with Kitten on The Keys\n\n\nSuzanne Ramsey aka Kitten on the Keys is a Bay Area Native who has toured extensively through the US and Europe. Her songbook is deep and wide. Pianist, accordionist, and singer- she plays a hodge podge\nof styles and eras. Kitschy Cabaret Originals, bawdy blues, unexpected covers, and forgotten gems of yesteryear. Vibrant, vivacious, and super fun. No Cover."
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "2-Step THURSDAY with VEOTIS",
-    "startTime": "2027-01-14T21:30:00-08:00",
-    "endTime": "2027-01-15T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/2-step-thursday-with-veotis-2-2026-09-10-2027-01-14/2027-01-14/",
-    "synopsis": "2-Step THURSDAY with VEOTIS\nSoul, Jazz, and Funk\nLive Music starts at 9:30pm\nNo Cover"
   },
   {
     "theater": "Madrone Art Bar",
@@ -345,6 +361,14 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "Madrone Artist Grant Showcase #2: Opening Reception",
+    "startTime": "2027-01-21T18:00:00-08:00",
+    "endTime": "2027-01-21T21:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-artist-grant-showcase-2-opening-reception/",
+    "synopsis": "2026 Madrone Artist Grant Showcase\nWinter Exhibition ❄️\nJoin us as we celebrate the second group of 2026 Madrone Artist Grant recipients and the opening of their work at Madrone Art Bar! 🎨\nOn the Main Wall:\nAngela Chu\nMaya Durham\nFront Window Installation:\nSelena Scott\nCome meet the artists, see the new work, grab a drink, and celebrate Madrone’s inaugural year of supporting local artists through the Madrone Artist Grant. 🥂\nExhibition: January 21st to March 22nd 2026\nOpening Reception: Thursday, January 21st, 6–9 PM\nMadrone Art Bar\n500 Divisadero St, San Francisco"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Josh Gelfand",
     "startTime": "2027-01-22T04:00:00-08:00",
     "endTime": "2027-01-23T03:59:00-08:00",
@@ -374,6 +398,14 @@
     "endTime": "2027-01-24T01:30:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/lets-go-disco-8-2026-01-24-2026-02-28-2026-03-28-2026-04-25-2026-07-25-2026-11-28-2027-01-23/2027-01-23/",
     "synopsis": "Let’s Go Disco in San Francisco 🌈 🪩\nEarly arrival recommended.\nBe yourself. Dress to dance.\nmotel club presents\nLet’s Go Disco\nMadrone Art Bar\n$10 9:30pm\n \n@motel.club\n@madroneartbar"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "NFL Divisional Round Playoffs",
+    "startTime": "2027-01-24T12:00:00-08:00",
+    "endTime": "2027-01-24T17:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/nfl-divisional-round-playoffs/",
+    "synopsis": "🏈 NFL DIVISIONAL PLAYOFFS — SOUND ON! 🔊\nCatch every play of the NFL Divisional Round @ Madrone on Sunday, January 24th! We’re turning the sound all the way up for both Sunday matchups.\n⏰ Kickoffs: 12:00 PM & 3:30 PM📍 Madrone Art Bar (500 Divisadero St)🍻 Full bar, good vibes, and zero missed calls.\nGrab your crew, claim your spot early, and settle in for a full afternoon of playoff football. Outside food is always welcome! 🍕🌮"
   },
   {
     "theater": "Madrone Art Bar",
@@ -449,11 +481,11 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "The No Theme Super Dance Jam",
-    "startTime": "2027-01-30T21:30:00-08:00",
-    "endTime": "2027-01-30T23:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/the-no-theme-super-dance-jam-2025-11-29-2026-05-30-2027-01-30/2027-01-30/",
-    "synopsis": "The No Theme Super Dance Jam\nWITH DJ SONNY PHONO\n9:30pm-2am\n$10 Cover"
+    "title": "NFL Conference Championship",
+    "startTime": "2027-01-31T12:00:00-08:00",
+    "endTime": "2027-01-31T17:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/nfl-conference-championship/",
+    "synopsis": "CONFERENCE CHAMPIONSHIP SUNDAY. SOUND ON. 🔊🏈\nSkip the crowded sports bars and watch both games with full audio on Divisadero. Doors open early—grab a booth, order a drink, and lock in for the road to the Super Bowl.\n📅 Sunday, Jan 31st⏰ 12:00 PM: NFC Championship⏰ 3:30 PM: AFC Championship 🎟️ No cover 🍕 Outside food welcome!"
   },
   {
     "theater": "Madrone Art Bar",

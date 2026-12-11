@@ -28,6 +28,13 @@
   },
   {
     "theater": "The Independent",
+    "title": "Mild Universe",
+    "startTime": "2027-03-05T21:00:00-08:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/mild-universe/",
+    "synopsis": "with Skyway Man, Theodor"
+  },
+  {
+    "theater": "The Independent",
     "title": "Rayland Baxter",
     "startTime": "2027-03-06T21:00:00-08:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/rayland-baxter/",
@@ -41,17 +48,17 @@
   },
   {
     "theater": "The Independent",
-    "title": "Temper City",
-    "startTime": "2027-03-09T20:00:00-08:00",
-    "sourceUrl": "https://www.theindependentsf.com/tm-event/temper-city/",
-    "synopsis": "with Fifteen0eight"
-  },
-  {
-    "theater": "The Independent",
     "title": "strongboi – MOVED TO CASTRO THEATRE",
     "startTime": "2027-03-09T20:00:00-08:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/strongboi/",
     "synopsis": "with Salami Rose Joe Louis"
+  },
+  {
+    "theater": "The Independent",
+    "title": "Temper City",
+    "startTime": "2027-03-09T20:00:00-08:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/temper-city/",
+    "synopsis": "with Fifteen0eight"
   },
   {
     "theater": "The Independent",
@@ -97,6 +104,12 @@
     "title": "sophia stel",
     "startTime": "2027-03-16T20:00:00-07:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/sophia-stel/"
+  },
+  {
+    "theater": "The Independent",
+    "title": "Bay Ledges",
+    "startTime": "2027-03-19T21:00:00-07:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/bay-ledges/"
   },
   {
     "theater": "The Independent",

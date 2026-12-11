@@ -33,6 +33,22 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "Pop Life",
+    "startTime": "2027-02-06T21:00:00-08:00",
+    "endTime": "2027-02-07T01:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/pop-life-2027-02-06/2027-02-06/",
+    "synopsis": "Have fun with your friends at POP LIFE – the music video party. Every first Saturday of the month!\nDisco, Soul, Top 40 Pop Hits, Party Anthems, Hip-Hop, One Hit Wonders, Guilty Pleasures, and more\n$10 at the door / 9pm-1:45am / 21+ / no dress code, dress how ya like!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "STRAIGHTEN IT OUT",
+    "startTime": "2027-02-13T04:00:00-08:00",
+    "endTime": "2027-02-14T03:59:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/straighten-it-out-2025-12-13-2027-01-09/2027-02-13/",
+    "synopsis": "Every 2nd Saturday\nSTRAIGHTEN IT OUT\nMadrone, 500 Divisadero St., SF\n21+ | 9pm-2am | $10 at 9:30PM\nStraight up, we play the jams we love. Whether it’s that song you heard growing up that you know all the words to, or a fresh new track that just dropped last week. We’ll even smack it up, flip it, and remix it on the fly if we’re feeling ourselves… And no genre is safe. If it makes you move, we play it!\nresidents\nPROOF\nANT ONE\nJERRY NICE\n+ special guests\ngenre\nHip-Hop, R&B, Classics, Remixes"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Motown on Mondays",
     "startTime": "2027-02-01T19:00:00-08:00",
     "endTime": "2027-02-02T01:30:00-08:00",
@@ -110,14 +126,6 @@
     "endTime": "2027-02-06T19:00:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/madrone-x-gamescape-monthly-game-night-2026-11-07-2027-01-02/2027-02-06/",
     "synopsis": "Join us for our monthly Game Night with Gamescape! 🎲♟️\nCome solo or bring friends and choose from a mix of party games, strategy games, chess, puzzles, and more. The Gamescape crew will be on hand to help you find a game and get started.\nFree, 21+, and outside food is welcome!\n1st Saturdays of the month // 4–7 PM at Madrone Art Bar"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "Pop Life",
-    "startTime": "2027-02-06T21:00:00-08:00",
-    "endTime": "2027-02-07T01:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/pop-life-2027-01-02/2027-02-06/",
-    "synopsis": "Have fun with your friends at POP LIFE – the music video party. Every first Saturday of the month!\nDisco, Soul, Top 40 Pop Hits, Party Anthems, Hip-Hop, One Hit Wonders, Guilty Pleasures, and more\n$10 at the door / 9pm-1:45am / 21+ / no dress code, dress how ya like!"
   },
   {
     "theater": "Madrone Art Bar",
@@ -201,11 +209,11 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "STRAIGHTEN IT OUT",
-    "startTime": "2027-02-13T04:00:00-08:00",
-    "endTime": "2027-02-14T03:59:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/straighten-it-out-2025-12-13/2027-02-13/",
-    "synopsis": "Every 2nd Saturday\nSTRAIGHTEN IT OUT\nMadrone, 500 Divisadero St., SF\n21+ | 9pm-2am | $10 at 9:30PM\nStraight up, we play the jams we love. Whether it’s that song you heard growing up that you know all the words to, or a fresh new track that just dropped last week. We’ll even smack it up, flip it, and remix it on the fly if we’re feeling ourselves… And no genre is safe. If it makes you move, we play it!\nresidents\nPROOF\nANT ONE\nJERRY NICE\n+ special guests\ngenre\nHip-Hop, R&B, Classics, Remixes"
+    "title": "GALENTINE&#8217;S DAY CRAFT EVENT 💖",
+    "startTime": "2027-02-13T17:00:00-08:00",
+    "endTime": "2027-02-13T19:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/galentines-day-craft-event-%f0%9f%92%96/",
+    "synopsis": "We’re hosting a Galentine’s Day craft event with local artist Risa Iwasaki Culbertson! More details to come! 😍 💌"
   },
   {
     "theater": "Madrone Art Bar",
