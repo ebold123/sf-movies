@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-12T06:37:01.571Z",
+  "generatedAt": "2026-12-13T05:16:37.134Z",
   "status": "discrepancies",
   "report": {
     "matched": 3,
@@ -37,6 +37,10 @@
         "startTime": "2026-12-16T20:00:00-08:00"
       },
       {
+        "title": "LIVE MUSIC: her devotion (fka Buddy Junior), Mox, Crosswords",
+        "startTime": "2027-01-02T20:00:00-08:00"
+      },
+      {
         "title": "LIVE MUSIC: Angela Autumn, Abbie McAllister (Presented by THROWIN' BO'S)",
         "startTime": "2027-01-24T20:00:00-08:00"
       },
@@ -58,10 +62,6 @@
       }
     ],
     "scenefOnly": [
-      {
-        "title": "Orfeo",
-        "startTime": "2026-12-12T12:30:00-08:00"
-      },
       {
         "title": "Dazed and Confused",
         "startTime": "2026-12-12T14:30:00-08:00"
@@ -206,7 +206,7 @@
     "collapsedDuplicates": 0,
     "excluded": {
       "ours": 5,
-      "scenef": 1
+      "scenef": 0
     }
   }
 }
