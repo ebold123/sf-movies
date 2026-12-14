@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-13T05:16:37.134Z",
+  "generatedAt": "2026-12-14T04:27:30.031Z",
   "status": "discrepancies",
   "report": {
     "matched": 3,
@@ -18,6 +18,11 @@
         "scenefTitle": "LIVE MUSIC: Country Risque, Samantha Henson & more"
       },
       {
+        "startTime": "2027-01-02T20:00:00-08:00",
+        "ourTitle": "LIVE MUSIC: her devotion (fka Buddy Junior), Mox, Crosswords",
+        "scenefTitle": "LIVE MUSIC: her devotion, Mox, Crosswords"
+      },
+      {
         "startTime": "2027-02-28T19:00:00-08:00",
         "ourTitle": "LIVE MUSIC: The Breathing Room, Dust Collector, Frank Liptak (Presented by THE LONG ROAD SOCIETY)",
         "scenefTitle": "LIVE MUSIC: Breathing Room, Dust Collector & more"
@@ -25,20 +30,12 @@
     ],
     "oursOnly": [
       {
-        "title": "LIVE MUSIC: June McDoom, Eliana Glass (Presented by THROWIN' BO'S)",
-        "startTime": "2026-12-12T20:00:00-08:00"
-      },
-      {
         "title": "LIVE MUSIC: Tracey Nelson (Presented by THROWIN' BO'S)",
         "startTime": "2026-12-13T20:00:00-08:00"
       },
       {
         "title": "LIVE MUSIC: Robber Robber, Bloodsports (Presented by THROWIN' BO'S)",
         "startTime": "2026-12-16T20:00:00-08:00"
-      },
-      {
-        "title": "LIVE MUSIC: her devotion (fka Buddy Junior), Mox, Crosswords",
-        "startTime": "2027-01-02T20:00:00-08:00"
       },
       {
         "title": "LIVE MUSIC: Angela Autumn, Abbie McAllister (Presented by THROWIN' BO'S)",
@@ -62,14 +59,6 @@
       }
     ],
     "scenefOnly": [
-      {
-        "title": "Dazed and Confused",
-        "startTime": "2026-12-12T14:30:00-08:00"
-      },
-      {
-        "title": "Orfeo",
-        "startTime": "2026-12-13T12:45:00-08:00"
-      },
       {
         "title": "Zi",
         "startTime": "2026-12-13T15:00:00-08:00"
