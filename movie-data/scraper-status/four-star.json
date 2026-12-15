@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-14T04:27:30.031Z",
+  "generatedAt": "2026-12-15T10:53:17.354Z",
   "status": "discrepancies",
   "report": {
     "matched": 3,
@@ -30,10 +30,6 @@
     ],
     "oursOnly": [
       {
-        "title": "LIVE MUSIC: Tracey Nelson (Presented by THROWIN' BO'S)",
-        "startTime": "2026-12-13T20:00:00-08:00"
-      },
-      {
         "title": "LIVE MUSIC: Robber Robber, Bloodsports (Presented by THROWIN' BO'S)",
         "startTime": "2026-12-16T20:00:00-08:00"
       },
@@ -59,14 +55,6 @@
       }
     ],
     "scenefOnly": [
-      {
-        "title": "Zi",
-        "startTime": "2026-12-13T15:00:00-08:00"
-      },
-      {
-        "title": "Springsteen: Deliver Me from Nowhere",
-        "startTime": "2026-12-15T19:00:00-08:00"
-      },
       {
         "title": "The Muppet Christmas Carol",
         "startTime": "2026-12-19T12:15:00-08:00"
@@ -195,7 +183,7 @@
     "collapsedDuplicates": 0,
     "excluded": {
       "ours": 5,
-      "scenef": 0
+      "scenef": 1
     }
   }
 }
