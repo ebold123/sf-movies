@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-16T06:39:15.531Z",
+  "generatedAt": "2026-12-16T21:50:21.226Z",
   "status": "discrepancies",
   "report": {
     "matched": 3,
@@ -29,10 +29,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "LIVE MUSIC: Robber Robber, Bloodsports (Presented by THROWIN' BO'S)",
-        "startTime": "2026-12-16T20:00:00-08:00"
-      },
       {
         "title": "LIVE MUSIC: Angela Autumn, Abbie McAllister (Presented by THROWIN' BO'S)",
         "startTime": "2027-01-24T20:00:00-08:00"
@@ -140,20 +136,16 @@
         "startTime": "2026-12-26T19:30:00-08:00"
       },
       {
+        "title": "Doctor Zhivago",
+        "startTime": "2026-12-27T12:30:00-08:00"
+      },
+      {
         "title": "The Thing",
-        "startTime": "2026-12-27T12:15:00-08:00"
+        "startTime": "2026-12-27T16:45:00-08:00"
       },
       {
         "title": "Fargo",
-        "startTime": "2026-12-27T14:45:00-08:00"
-      },
-      {
-        "title": "Dance Freak",
-        "startTime": "2026-12-27T17:15:00-08:00"
-      },
-      {
-        "title": "Alantutorial",
-        "startTime": "2026-12-27T19:45:00-08:00"
+        "startTime": "2026-12-27T19:30:00-08:00"
       },
       {
         "title": "Fargo",
@@ -182,8 +174,8 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 7,
-      "scenef": 1
+      "ours": 8,
+      "scenef": 0
     }
   }
 }

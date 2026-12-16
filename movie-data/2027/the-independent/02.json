@@ -68,6 +68,12 @@
   },
   {
     "theater": "The Independent",
+    "title": "Sawyer Hill",
+    "startTime": "2027-02-16T20:00:00-08:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/sawyer-hill/"
+  },
+  {
+    "theater": "The Independent",
     "title": "CODEFENDANTS + Jakob Nowell and THE CASTLE",
     "startTime": "2027-02-17T20:00:00-08:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/codefendants-jakob-nowell-and-the-castle/"
