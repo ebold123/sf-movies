@@ -27,6 +27,13 @@
   },
   {
     "theater": "Great American Music Hall",
+    "title": "Reverend Horton Heat",
+    "startTime": "2027-04-10T20:00:00-07:00",
+    "sourceUrl": "https://wl.seetickets.us/event/reverend-horton-heat/713879?afflky=GreatAmericanMusicHall",
+    "synopsis": "with Bosko Baker"
+  },
+  {
+    "theater": "Great American Music Hall",
     "title": "Gorilla Biscuits, Terror",
     "startTime": "2027-04-11T18:30:00-07:00",
     "sourceUrl": "https://wl.seetickets.us/event/gorilla-biscuits-terror/713228?afflky=GreatAmericanMusicHall",
@@ -45,6 +52,13 @@
     "startTime": "2027-04-20T20:00:00-07:00",
     "sourceUrl": "https://wl.seetickets.us/event/elder/709965?afflky=GreatAmericanMusicHall",
     "synopsis": "with Blackwater Holylight"
+  },
+  {
+    "theater": "Great American Music Hall",
+    "title": "Korpiklaani",
+    "startTime": "2027-04-26T18:30:00-07:00",
+    "sourceUrl": "https://wl.seetickets.us/event/korpiklaani/714862?afflky=GreatAmericanMusicHall",
+    "synopsis": "with TrollfesT, Nine Treasures"
   },
   {
     "theater": "Great American Music Hall",
