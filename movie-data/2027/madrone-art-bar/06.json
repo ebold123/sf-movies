@@ -1,6 +1,30 @@
 [
   {
     "theater": "Madrone Art Bar",
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-06-02T21:30:00-07:00",
+    "endTime": "2027-06-03T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-02/",
+    "synopsis": "9:30pm-12:30am\nMore details to come!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-06-09T21:30:00-07:00",
+    "endTime": "2027-06-10T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-09/",
+    "synopsis": "9:30pm-12:30am\nMore details to come!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-06-16T21:30:00-07:00",
+    "endTime": "2027-06-17T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-16/",
+    "synopsis": "9:30pm-12:30am\nMore details to come!"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "LIVE MODEL TUESDAY SKETCH",
     "startTime": "2027-06-01T18:30:00-07:00",
     "endTime": "2027-06-01T20:30:00-07:00",
@@ -22,14 +46,6 @@
     "endTime": "2027-06-02T20:30:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/jerome-clay-2-2025-12-03-2026-02-04-2027-01-06/2027-06-02/",
     "synopsis": "A lecture series and party for smarties.\nHosted by Big Brain\n7pm-8:45pm\nAdvance tickets available at Big Brain SF"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-06-02T21:30:00-07:00",
-    "endTime": "2027-06-03T00:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-02/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
   },
   {
     "theater": "Madrone Art Bar",
@@ -105,11 +121,11 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-06-09T21:30:00-07:00",
-    "endTime": "2027-06-10T00:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-09/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
+    "title": "Monthly Trivia Night",
+    "startTime": "2027-06-09T19:00:00-07:00",
+    "endTime": "2027-06-09T21:00:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/monthly-trivia-night-2027-01-13/2027-06-09/",
+    "synopsis": "7-9PM, Free\nThe 2nd Wednesday of every month. Join us for a new monthly trivia night @ Madrone!"
   },
   {
     "theater": "Madrone Art Bar",
@@ -201,18 +217,26 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-06-16T21:30:00-07:00",
-    "endTime": "2027-06-17T00:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-16/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "MACY BLACKMAN",
     "startTime": "2027-06-17T18:00:00-07:00",
     "endTime": "2027-06-17T20:00:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/macy-blackman-5/2027-06-17/",
     "synopsis": "6-8pm Macy Blackman on the Piano\nNo Cover\nNew Orleans R&B\nHearing Macy Blackman is like stepping into New Orleans in 1955."
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "TWANG PEAKS",
+    "startTime": "2027-06-18T18:30:00-07:00",
+    "endTime": "2027-06-18T20:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/twang-peaks-4/2027-06-18/",
+    "synopsis": "Bluegrass, Swing & other S$*t\n6:30-8:30pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "WILD CARD",
+    "startTime": "2027-06-18T21:00:00-07:00",
+    "endTime": "2027-06-18T23:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/wild-card-2026-04-17-2027-01-15/2027-06-18/",
+    "synopsis": "Ante up! DJs King Most and White Mike host a night of drinks and dancing, dealing out your favorite hip hop, funk and dance jams—including some unexpected gems. Music starts at 9pm. $10 cover at 9:30pm / 21 & up w/ID"
   }
 ]

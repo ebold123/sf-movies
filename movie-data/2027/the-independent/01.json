@@ -1,6 +1,12 @@
 [
   {
     "theater": "The Independent",
+    "title": "The Flatliners",
+    "startTime": "2027-01-26T20:00:00-08:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/the-flatliners/"
+  },
+  {
+    "theater": "The Independent",
     "title": "SHĀHERI",
     "startTime": "2027-01-02T21:00:00-08:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/shaheri/",
@@ -95,12 +101,6 @@
     "title": "The Brothers Comatose",
     "startTime": "2027-01-23T21:00:00-08:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/the-brothers-comatose-2/"
-  },
-  {
-    "theater": "The Independent",
-    "title": "The Flatliners",
-    "startTime": "2027-01-26T20:00:00-08:00",
-    "sourceUrl": "https://www.theindependentsf.com/tm-event/the-flatliners/"
   },
   {
     "theater": "The Independent",

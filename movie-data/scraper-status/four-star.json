@@ -1,17 +1,12 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-17T18:29:52.107Z",
+  "generatedAt": "2026-12-18T18:11:38.986Z",
   "status": "discrepancies",
   "report": {
     "matched": 3,
     "timeMismatches": [],
     "titleMismatches": [
-      {
-        "startTime": "2026-12-17T20:00:00-08:00",
-        "ourTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Solo), R.E. Seraphin",
-        "scenefTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Duo)"
-      },
       {
         "startTime": "2026-12-18T20:00:00-08:00",
         "ourTitle": "LIVE MUSIC: Country Risquè, Samantha Henson, Sam Hirst",
@@ -73,7 +68,7 @@
       },
       {
         "title": "Meet Me in St. Louis",
-        "startTime": "2026-12-20T12:15:00-08:00"
+        "startTime": "2026-12-20T12:05:00-08:00"
       },
       {
         "title": "A Charlie Brown Christmas",

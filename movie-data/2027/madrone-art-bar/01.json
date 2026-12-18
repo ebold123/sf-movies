@@ -41,6 +41,38 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-01-06T21:30:00-08:00",
+    "endTime": "2027-01-07T00:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/",
+    "synopsis": "9:30pm-12:30am\nMore details to come!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-01-13T21:30:00-08:00",
+    "endTime": "2027-01-14T00:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-13/",
+    "synopsis": "9:30pm-12:30am\nMore details to come!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-01-20T21:30:00-08:00",
+    "endTime": "2027-01-21T00:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-20/",
+    "synopsis": "9:30pm-12:30am\nMore details to come!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-01-27T21:30:00-08:00",
+    "endTime": "2027-01-28T00:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-27/",
+    "synopsis": "9:30pm-12:30am\nMore details to come!"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Max Cowan",
     "startTime": "2027-01-01T04:00:00-08:00",
     "endTime": "2027-01-02T03:59:00-08:00",
@@ -118,14 +150,6 @@
     "endTime": "2027-01-06T20:30:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/jerome-clay-2-2025-12-03-2026-02-04-2027-01-06/2027-01-06/",
     "synopsis": "A lecture series and party for smarties.\nHosted by Big Brain\n7pm-8:45pm\nAdvance tickets available at Big Brain SF"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-01-06T21:30:00-08:00",
-    "endTime": "2027-01-07T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
   },
   {
     "theater": "Madrone Art Bar",
@@ -222,14 +246,6 @@
     "endTime": "2027-01-13T21:00:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/monthly-trivia-night-2027-01-13/2027-01-13/",
     "synopsis": "7-9PM, Free\nThe 2nd Wednesday of every month. Join us for a new monthly trivia night @ Madrone!"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-01-13T21:30:00-08:00",
-    "endTime": "2027-01-14T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-13/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
   },
   {
     "theater": "Madrone Art Bar",
@@ -337,14 +353,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-01-20T21:30:00-08:00",
-    "endTime": "2027-01-21T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-20/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "MACY BLACKMAN",
     "startTime": "2027-01-21T18:00:00-08:00",
     "endTime": "2027-01-21T20:00:00-08:00",
@@ -433,11 +441,11 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-01-27T21:30:00-08:00",
-    "endTime": "2027-01-28T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-27/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
+    "title": "Bar is Closed",
+    "startTime": "2027-01-27T04:00:00-08:00",
+    "endTime": "2027-01-28T03:59:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/bar-is-closed-9/",
+    "synopsis": "Staff Appreciation Day\nBar is Closed"
   },
   {
     "theater": "Madrone Art Bar",
