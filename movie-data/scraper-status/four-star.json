@@ -1,17 +1,12 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-18T18:11:38.986Z",
+  "generatedAt": "2026-12-19T17:41:25.427Z",
   "status": "discrepancies",
   "report": {
     "matched": 3,
     "timeMismatches": [],
     "titleMismatches": [
-      {
-        "startTime": "2026-12-18T20:00:00-08:00",
-        "ourTitle": "LIVE MUSIC: Country Risquè, Samantha Henson, Sam Hirst",
-        "scenefTitle": "LIVE MUSIC: Country Risque, Samantha Henson & more"
-      },
       {
         "startTime": "2027-01-02T20:00:00-08:00",
         "ourTitle": "LIVE MUSIC: her devotion (fka Buddy Junior), Mox, Crosswords",
@@ -33,7 +28,7 @@
         "startTime": "2027-01-25T20:00:00-08:00"
       },
       {
-        "title": "LIVE MUSIC: Morgan Garrett, Lucy Liyou (Presented by THROWIN' BO'S)",
+        "title": "LIVE MUSIC: Morgan Garrett, Christian Molenaar (Presented by THROWIN' BO'S)",
         "startTime": "2027-01-26T20:00:00-08:00"
       },
       {
