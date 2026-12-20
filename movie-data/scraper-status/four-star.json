@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-19T17:41:25.427Z",
+  "generatedAt": "2026-12-20T17:50:14.512Z",
   "status": "discrepancies",
   "report": {
     "matched": 3,
@@ -42,118 +42,6 @@
     ],
     "scenefOnly": [
       {
-        "title": "The Muppet Christmas Carol",
-        "startTime": "2026-12-19T12:15:00-08:00"
-      },
-      {
-        "title": "A Charlie Brown Christmas",
-        "startTime": "2026-12-19T14:30:00-08:00"
-      },
-      {
-        "title": "Little Women",
-        "startTime": "2026-12-19T15:45:00-08:00"
-      },
-      {
-        "title": "A Charlie Brown Christmas",
-        "startTime": "2026-12-19T18:30:00-08:00"
-      },
-      {
-        "title": "Meet Me in St. Louis",
-        "startTime": "2026-12-19T19:45:00-08:00"
-      },
-      {
-        "title": "Meet Me in St. Louis",
-        "startTime": "2026-12-20T12:05:00-08:00"
-      },
-      {
-        "title": "A Charlie Brown Christmas",
-        "startTime": "2026-12-20T14:45:00-08:00"
-      },
-      {
-        "title": "The Muppet Christmas Carol",
-        "startTime": "2026-12-20T16:00:00-08:00"
-      },
-      {
-        "title": "A Charlie Brown Christmas",
-        "startTime": "2026-12-20T18:15:00-08:00"
-      },
-      {
-        "title": "A Christmas Carol",
-        "startTime": "2026-12-20T19:30:00-08:00"
-      },
-      {
-        "title": "The Muppet Christmas Carol",
-        "startTime": "2026-12-21T17:15:00-08:00"
-      },
-      {
-        "title": "Little Women",
-        "startTime": "2026-12-21T19:30:00-08:00"
-      },
-      {
-        "title": "Die Hard",
-        "startTime": "2026-12-22T17:00:00-08:00"
-      },
-      {
-        "title": "The Muppet Christmas Carol",
-        "startTime": "2026-12-22T20:00:00-08:00"
-      },
-      {
-        "title": "Die Hard",
-        "startTime": "2026-12-23T17:00:00-08:00"
-      },
-      {
-        "title": "Rex: A Dinosaur's Story",
-        "startTime": "2026-12-23T20:00:00-08:00"
-      },
-      {
-        "title": "A Charlie Brown Christmas",
-        "startTime": "2026-12-24T16:15:00-08:00"
-      },
-      {
-        "title": "Die Hard",
-        "startTime": "2026-12-24T17:30:00-08:00"
-      },
-      {
-        "title": "The Thing",
-        "startTime": "2026-12-26T12:30:00-08:00"
-      },
-      {
-        "title": "Doctor Zhivago",
-        "startTime": "2026-12-26T15:15:00-08:00"
-      },
-      {
-        "title": "The Thing",
-        "startTime": "2026-12-26T19:30:00-08:00"
-      },
-      {
-        "title": "Doctor Zhivago",
-        "startTime": "2026-12-27T12:30:00-08:00"
-      },
-      {
-        "title": "The Thing",
-        "startTime": "2026-12-27T16:45:00-08:00"
-      },
-      {
-        "title": "Fargo",
-        "startTime": "2026-12-27T19:30:00-08:00"
-      },
-      {
-        "title": "Fargo",
-        "startTime": "2026-12-28T16:30:00-08:00"
-      },
-      {
-        "title": "Doctor Zhivago",
-        "startTime": "2026-12-28T19:00:00-08:00"
-      },
-      {
-        "title": "Fargo",
-        "startTime": "2026-12-30T17:00:00-08:00"
-      },
-      {
-        "title": "Dead Mountaineer's Hotel",
-        "startTime": "2026-12-30T19:30:00-08:00"
-      },
-      {
         "title": "A Bronx Tale",
         "startTime": "2027-01-29T19:30:00-08:00"
       },
@@ -164,8 +52,8 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 8,
-      "scenef": 0
+      "ours": 7,
+      "scenef": 23
     }
   }
 }
