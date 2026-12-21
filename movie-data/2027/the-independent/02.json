@@ -62,6 +62,12 @@
   },
   {
     "theater": "The Independent",
+    "title": "The Emo Night Tour",
+    "startTime": "2027-02-13T21:00:00-08:00",
+    "sourceUrl": "https://www.theindependentsf.com/tm-event/the-emo-night-tour-14/"
+  },
+  {
+    "theater": "The Independent",
     "title": "Ikkimel",
     "startTime": "2027-02-14T20:00:00-08:00",
     "sourceUrl": "https://www.theindependentsf.com/tm-event/ikkimel/"

@@ -25,14 +25,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Hella Cheese",
-    "startTime": "2027-06-11T21:30:00-07:00",
-    "endTime": "2027-06-12T01:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2027-02-12/2027-06-11/",
-    "synopsis": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "STRAIGHTEN IT OUT",
     "startTime": "2027-06-12T04:00:00-07:00",
     "endTime": "2027-06-13T03:59:00-07:00",
@@ -169,6 +161,14 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "Hella Cheese",
+    "startTime": "2027-06-11T21:30:00-07:00",
+    "endTime": "2027-06-12T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2027-02-12/2027-06-11/",
+    "synopsis": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "HEAVY SOUNDS",
     "startTime": "2027-06-12T19:00:00-07:00",
     "endTime": "2027-06-12T21:00:00-07:00",
@@ -278,5 +278,13 @@
     "endTime": "2027-06-20T21:00:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/spikes-open-mic-sunday-b3-sessions-2025-11-23/2027-06-20/",
     "synopsis": "Sunday B3 Sessions Hosted by Adam Shulman and Mike Olmos\nSwinging soul jazz with a jam session to follow\n9pm-Close\n \nNo Cover"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Motown on Mondays",
+    "startTime": "2027-06-21T19:00:00-07:00",
+    "endTime": "2027-06-22T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/motown-on-mondays-79-2025-12-01-2026-04-27/2027-06-21/",
+    "synopsis": "It’s only Monday if you treat it like one! DJ Gordo Cabeza and weekly guests play originals, exclusive remixes and close relatives of your favorite Motown songs. The most talked about night in town! Starting at 7pm. Doors 4pm – 2am / 21 & up w/ID $5 cover after 8pm"
   }
 ]

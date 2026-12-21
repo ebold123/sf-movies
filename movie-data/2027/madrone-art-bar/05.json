@@ -57,14 +57,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Hella Cheese",
-    "startTime": "2027-05-14T21:30:00-07:00",
-    "endTime": "2027-05-15T01:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2027-02-12/2027-05-14/",
-    "synopsis": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "Madrone x Gamescape: Monthly Game Night",
     "startTime": "2027-05-01T16:00:00-07:00",
     "endTime": "2027-05-01T19:00:00-07:00",
@@ -230,6 +222,14 @@
     "endTime": "2027-05-15T03:59:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/josh-gelfand-26/2027-05-14/",
     "synopsis": "6:30pm-8:30pm Josh Gelfand on Piano\nPlaying all the songs from your one friend’s favorite playlist, and some of the ones from yours."
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Hella Cheese",
+    "startTime": "2027-05-14T21:30:00-07:00",
+    "endTime": "2027-05-15T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2027-02-12/2027-05-14/",
+    "synopsis": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM"
   },
   {
     "theater": "Madrone Art Bar",
