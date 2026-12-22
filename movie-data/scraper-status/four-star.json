@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-21T21:43:04.105Z",
+  "generatedAt": "2026-12-22T19:57:18.797Z",
   "status": "discrepancies",
   "report": {
     "matched": 3,
@@ -42,6 +42,82 @@
     ],
     "scenefOnly": [
       {
+        "title": "Adaptation.",
+        "startTime": "2027-01-01T16:45:00-08:00"
+      },
+      {
+        "title": "Moonstruck",
+        "startTime": "2027-01-01T19:30:00-08:00"
+      },
+      {
+        "title": "The Goonies",
+        "startTime": "2027-01-03T12:45:00-08:00"
+      },
+      {
+        "title": "Moonstruck",
+        "startTime": "2027-01-03T15:30:00-08:00"
+      },
+      {
+        "title": "Adaptation.",
+        "startTime": "2027-01-03T18:00:00-08:00"
+      },
+      {
+        "title": "Chan Is Missing",
+        "startTime": "2027-01-06T19:30:00-08:00"
+      },
+      {
+        "title": "The Bad Lieutenant - Port of Call: New Orleans",
+        "startTime": "2027-01-07T19:30:00-08:00"
+      },
+      {
+        "title": "Blow-Up",
+        "startTime": "2027-01-08T20:00:00-08:00"
+      },
+      {
+        "title": "The Bad Lieutenant - Port of Call: New Orleans",
+        "startTime": "2027-01-09T12:30:00-08:00"
+      },
+      {
+        "title": "8MM",
+        "startTime": "2027-01-09T15:15:00-08:00"
+      },
+      {
+        "title": "The Bad Lieutenant - Port of Call: New Orleans",
+        "startTime": "2027-01-10T16:15:00-08:00"
+      },
+      {
+        "title": "8MM",
+        "startTime": "2027-01-10T19:00:00-08:00"
+      },
+      {
+        "title": "High Heels",
+        "startTime": "2027-01-14T19:30:00-08:00"
+      },
+      {
+        "title": "Night Moves",
+        "startTime": "2027-01-21T19:30:00-08:00"
+      },
+      {
+        "title": "The French Connection",
+        "startTime": "2027-01-22T19:30:00-08:00"
+      },
+      {
+        "title": "Night Moves",
+        "startTime": "2027-01-23T12:30:00-08:00"
+      },
+      {
+        "title": "The French Connection",
+        "startTime": "2027-01-23T15:00:00-08:00"
+      },
+      {
+        "title": "The French Connection",
+        "startTime": "2027-01-24T12:30:00-08:00"
+      },
+      {
+        "title": "Night Moves",
+        "startTime": "2027-01-24T15:00:00-08:00"
+      },
+      {
         "title": "A Bronx Tale",
         "startTime": "2027-01-29T19:30:00-08:00"
       },
@@ -53,7 +129,7 @@
     "collapsedDuplicates": 0,
     "excluded": {
       "ours": 7,
-      "scenef": 18
+      "scenef": 16
     }
   }
 }

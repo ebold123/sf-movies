@@ -33,6 +33,14 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "Madrone x Gamescape: Monthly Game Night",
+    "startTime": "2027-06-05T16:00:00-07:00",
+    "endTime": "2027-06-05T19:00:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-x-gamescape-monthly-game-night-2026-11-07-2027-02-06/2027-06-05/",
+    "synopsis": "Join us for our monthly Game Night with Gamescape! 🎲♟️\nCome solo or bring friends and choose from a mix of party games, strategy games, chess, puzzles, and more. The Gamescape crew will be on hand to help you find a game and get started.\nFree, 21+, and outside food is welcome!\n1st Saturdays of the month // 4–7 PM at Madrone Art Bar"
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "LIVE MODEL TUESDAY SKETCH",
     "startTime": "2027-06-01T18:30:00-07:00",
     "endTime": "2027-06-01T20:30:00-07:00",
@@ -78,14 +86,6 @@
     "endTime": "2027-06-05T01:00:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/nu-noize-2027-02-05/2027-06-04/",
     "synopsis": "NU NOIZE\nA dance party.\ncome early. leave sweaty.\nwith DJs Mackswell & Knowpa.\n\n\n$10 cover at 9:30pm / 21 up w/ID\nGuarantee your spot!"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "Madrone x Gamescape: Monthly Game Night",
-    "startTime": "2027-06-05T16:00:00-07:00",
-    "endTime": "2027-06-05T19:00:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-x-gamescape-monthly-game-night-2026-11-07-2027-01-02/2027-06-05/",
-    "synopsis": "Join us for our monthly Game Night with Gamescape! 🎲♟️\nCome solo or bring friends and choose from a mix of party games, strategy games, chess, puzzles, and more. The Gamescape crew will be on hand to help you find a game and get started.\nFree, 21+, and outside food is welcome!\n1st Saturdays of the month // 4–7 PM at Madrone Art Bar"
   },
   {
     "theater": "Madrone Art Bar",
@@ -286,5 +286,21 @@
     "endTime": "2027-06-22T01:30:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/motown-on-mondays-79-2025-12-01-2026-04-27/2027-06-21/",
     "synopsis": "It’s only Monday if you treat it like one! DJ Gordo Cabeza and weekly guests play originals, exclusive remixes and close relatives of your favorite Motown songs. The most talked about night in town! Starting at 7pm. Doors 4pm – 2am / 21 & up w/ID $5 cover after 8pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "LIVE MODEL TUESDAY SKETCH",
+    "startTime": "2027-06-22T18:30:00-07:00",
+    "endTime": "2027-06-22T20:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/livemodelsketch-2026-06-23-2026-10-06-2026-11-03/2027-06-22/",
+    "synopsis": "LIVE MODEL TUESDAY SKETCH\nhosted by Sketchboard Co.\n$15 fee to draw the model\nEvery Tuesday 6:30 to 8:30 PM\nwith live music by Twango\nBring your own materials\nNo Photos Please Respect the Models"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Karaoke",
+    "startTime": "2027-06-22T21:30:00-07:00",
+    "endTime": "2027-06-23T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2027-01-05/2027-06-22/",
+    "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
   }
 ]
