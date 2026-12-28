@@ -44,24 +44,8 @@
     "title": "MADRONE OPEN DECKS",
     "startTime": "2027-01-06T21:30:00-08:00",
     "endTime": "2027-01-07T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-01-13T21:30:00-08:00",
-    "endTime": "2027-01-14T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-13/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-01-20T21:30:00-08:00",
-    "endTime": "2027-01-21T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-20/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-06/",
+    "synopsis": "Our booth is open every Wednesday night! Local DJs take over the decks for a weekly, anything-goes late-night session at Madrone."
   },
   {
     "theater": "Madrone Art Bar",
@@ -89,6 +73,86 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "APOCALYPSE SUNDAY",
+    "startTime": "2027-01-03T04:00:00-08:00",
+    "endTime": "2027-01-04T03:59:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/apocalypse-sunday-14-2025-12-07-2026-07-05-2027-01-03/",
+    "synopsis": "So what exactly is APOCALYPSE SUNDAY? Consider it a sort-of variety show for people with very few options left. Primarily a musical revue, APOCALYPSE SUNDAY features the music of Bay Area horrorbilly faves The Pine Box Boys, singers of songs of murder and misery. The Boys will also appear as their alter-ego band Lester T. Raww’s Graveside Quartet, whose music has been described as “Tin Pan Alley charm, with Addams Family grim.” Rounding out the regular entertainment is “Gentleman” Jimmy Hadley and his songs of debauchery and poor life choices.  And since variety is the spice of life, each week will feature another SF/Bay Area band or artist.\n5-8PM"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Big Brain",
+    "startTime": "2027-01-06T18:30:00-08:00",
+    "endTime": "2027-01-06T20:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/jerome-clay-2-2025-12-03-2026-02-04-2027-01-06/",
+    "synopsis": "A lecture series and party for smarties.\nHosted by Big Brain\n7pm-8:45pm\nAdvance tickets available at Big Brain SF"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Monthly Trivia Night",
+    "startTime": "2027-01-13T19:00:00-08:00",
+    "endTime": "2027-01-13T21:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/monthly-trivia-night-2027-01-13/",
+    "synopsis": "7PM, Free to play\nThe 2nd Wednesday of every month. Join us for a new monthly trivia night @ Madrone!\nExpect a mix of categories, plenty of curveballs, drinks, friendly competition, and prizes. 🤔\n🏆 TEAM CAP & TABLE RESERVATIONS:\nTo keep the game moving, we will be capping it at 18 teams (max 6 players per team).\n• Reserved Tables: Limited availability. Table reservations open Monday, January 11th via our Partiful text blast. RSVP on Partiful to get notified!\n• Bar & Standing Spots: Bar stools & standing room are strictly first-come, first-served. Show up early and register your team at the DJ booth before 7PM to lock in a spot!\nRegistration closes once Round 1 starts (no late team additions!)\n📝 THE RULES: OLD SCHOOL.\nNo apps and no phones! Just good old-fashioned brainpower, team debate, and whatever brain cells you’ve got left.\n🍕 OUTSIDE FOOD WELCOME:\nWe’ve got the drinks covered, so swing by Bi-Rite or bring your favorite takeout!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "TWANG PEAKS",
+    "startTime": "2027-01-15T18:30:00-08:00",
+    "endTime": "2027-01-15T20:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/twang-peaks-4/2027-01-15/",
+    "synopsis": "Bluegrass, Swing & other S$*t\n6:30-8:30pm"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "WILD CARD",
+    "startTime": "2027-01-15T21:00:00-08:00",
+    "endTime": "2027-01-15T23:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/wild-card-2026-04-17-2027-01-15/",
+    "synopsis": "Ante up! DJs King Most and White Mike host a night of drinks and dancing, dealing out your favorite hip hop, funk and dance jams—including some unexpected gems. Music starts at 9pm. $10 cover at 9:30pm / 21 & up w/ID\nGuarantee your spot!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "FRINGE: THE INDIE ROCK DANCE PARTY",
+    "startTime": "2027-01-16T21:00:00-08:00",
+    "endTime": "2027-01-17T02:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/fringe-the-indie-rock-dance-party-9-2021-08-21-2026-02-21-2026-04-18-2026-08-15-2027-01-16/",
+    "synopsis": "Fringe spins Yeah Yeah Yeahs * The Killers * LCD Soundsystem * ROBYN * Cut Copy * Passion Pit * MGMT * The Strokes * Phoenix * Empire of the Sun * Wet Leg * Phoebe Bridgers * Foster the People * Chappell Roan * The White Stripes * CHVRCHES * Chromeo * Lorde * Icona Pop * Charli XCX and much more…\nFringe, the indie music video dance party, is every 3rd Saturday with DJs Blondie K, Starr Noir, subOctave, Jon, and DJ Tempo at Madrone Art Bar in San Francisco.\nFree fringe swag and LED cat ears while they last (arrive early).\nIndie Rock * Indie Pop * Indie Sleaze * 00s Indie Hits * Alternative Rock * Bloghaus * Electro Pop * Indie Anthems\n9pm-2am\nMadrone Art Bar\n500 Divisadero Street @ Fell\n$10 after 9:30pm at the door\n21 UP\n@fringesf\nVoted “Best Dance Party” in SFWeekly & SFBG\n\n\n\n\nGuarantee your spot!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "MACY BLACKMAN",
+    "startTime": "2027-01-21T18:00:00-08:00",
+    "endTime": "2027-01-21T20:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/macy-blackman-5/2027-01-21/",
+    "synopsis": "6-8pm Macy Blackman on the Piano\nNo Cover\nNew Orleans R&B\nHearing Macy Blackman is like stepping into New Orleans in 1955."
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "I HEART THE 90s",
+    "startTime": "2027-01-22T21:30:00-08:00",
+    "endTime": "2027-01-23T01:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/i-heart-the-90s-2025-11-28-2026-03-27-2026-09-25-2027-01-22/",
+    "synopsis": "DJs Samala, Mr. Grant, N Such, Mama K and Sonny Phono rocking hip hop, dance, alternative, grunge, reggae, etc. VJ Teo with the live visual mixing of 90s music video classics and beyond. SF’s Original 90s Dance Party\nMusic starts at 9pm. $10 at 9:30pm / 21 & up w/ID\nGuarantee your spot!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Aaron Hammerman",
+    "startTime": "2027-01-28T18:30:00-08:00",
+    "endTime": "2027-01-28T20:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/the-deep-basement-shakers-2026-01-22-2026-03-26-2026-08-27/2027-01-28/",
+    "synopsis": "Aaron Hammerman of the Deep Basement Shakers specializes in primal, joint-rocking boogie, barrelhouse, blues and early R&B. Vintage, foot- stomping American roots music designed for good times. Let’s get down! 6:30 – 8:30pm No Cover"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Huney Knuckles",
+    "startTime": "2027-01-28T21:00:00-08:00",
+    "endTime": "2027-01-29T00:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/huney-knuckles-14-2026-01-22-2026-07-23-2026-09-24/2027-01-28/",
+    "synopsis": "HUGE NOISE, world class musicianship, mind-bending solos, and uber funky jams\nKevin Wong, Darian Gray, Tony Peebles & Bian Sheu\n9pm-12:30am / $7\nThe newest kids on the block, the Huney Knuckles (formerly the Black Star Pirates) combines the left hand keyboard bass wizardry of Kevin Wong with the indomitable pocket of Darian Gray, touring drummer for Booker T Jones for the past 14 years. Founded in early 2021, the Huney Knuckles were birthed during the quarantine at Black Star Pirate BBQ when they teamed up with Grammy winning saxophonist Tony Peebles & Virtuoso guitarist Brian Sheu to bring the joy of live music to one of the first places in town to host socially distanced outdoor live music. Fusing watertight grooves with high energy shreds that will make you want to jump out of your seat, this 4-piece has made a huge noise in the local scene, drawing new fans left & right at every show with their world class musicianship, mind-bending solos, and uber-funky jams."
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Max Cowan",
     "startTime": "2027-01-01T04:00:00-08:00",
     "endTime": "2027-01-02T03:59:00-08:00",
@@ -109,7 +173,7 @@
     "startTime": "2027-01-02T16:00:00-08:00",
     "endTime": "2027-01-02T19:00:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/madrone-x-gamescape-monthly-game-night-2026-11-07-2027-01-02/",
-    "synopsis": "Join us for our monthly Game Night with Gamescape! 🎲♟️\nCome solo or bring friends and choose from a mix of party games, strategy games, chess, puzzles, and more. The Gamescape crew will be on hand to help you find a game and get started.\nFree, 21+, and outside food is welcome!\n1st Saturdays of the month // 4–7 PM at Madrone Art Bar"
+    "synopsis": "Join us for our monthly Game Night with Gamescape! 🎲♟️\nCome solo or bring friends and choose from a mix of party games, strategy games, chess, puzzles, and more. The Gamescape crew will be on hand to help you find a game and get started.\nFree, 21+, and outside food is welcome!\n1st Saturdays of the month // 4–7 PM at Madrone Art Bar\nRSVP via Partiful"
   },
   {
     "theater": "Madrone Art Bar",
@@ -118,14 +182,6 @@
     "endTime": "2027-01-03T01:30:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/pop-life-2027-01-02/",
     "synopsis": "Have fun with your friends at POP LIFE – the music video party. Every first Saturday of the month!\nDisco, Soul, Top 40 Pop Hits, Party Anthems, Hip-Hop, One Hit Wonders, Guilty Pleasures, and more\n$10 at the door / 9pm-1:45am / 21+ / no dress code, dress how ya like!\nGuarantee your spot!"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "APOCALYPSE SUNDAY",
-    "startTime": "2027-01-03T04:00:00-08:00",
-    "endTime": "2027-01-04T03:59:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/apocalypse-sunday-14-2025-12-07-2026-07-05-2026-08-02/2027-01-03/",
-    "synopsis": "So what exactly is APOCALYPSE SUNDAY? Consider it a sort-of variety show for people with very few options left. Primarily a musical revue, APOCALYPSE SUNDAY features the music of Bay Area horrorbilly faves The Pine Box Boys, singers of songs of murder and misery. The Boys will also appear as their alter-ego band Lester T. Raww’s Graveside Quartet, whose music has been described as “Tin Pan Alley charm, with Addams Family grim.” Rounding out the regular entertainment is “Gentleman” Jimmy Hadley and his songs of debauchery and poor life choices.  And since variety is the spice of life, each week will feature another SF/Bay Area band or artist.\n5-8PM"
   },
   {
     "theater": "Madrone Art Bar",
@@ -158,14 +214,6 @@
     "endTime": "2027-01-06T00:30:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2027-01-05/2027-01-05/",
     "synopsis": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "Big Brain",
-    "startTime": "2027-01-06T18:30:00-08:00",
-    "endTime": "2027-01-06T20:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/jerome-clay-2-2025-12-03-2026-02-04-2027-01-06/2027-01-06/",
-    "synopsis": "A lecture series and party for smarties.\nHosted by Big Brain\n7pm-8:45pm\nAdvance tickets available at Big Brain SF"
   },
   {
     "theater": "Madrone Art Bar",
@@ -257,11 +305,11 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Monthly Trivia Night",
-    "startTime": "2027-01-13T19:00:00-08:00",
-    "endTime": "2027-01-13T21:00:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/monthly-trivia-night-2027-01-13/2027-01-13/",
-    "synopsis": "7-9PM, Free\nThe 2nd Wednesday of every month. Join us for a new monthly trivia night @ Madrone!"
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-01-13T21:30:00-08:00",
+    "endTime": "2027-01-14T00:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-13/",
+    "synopsis": "Our booth is open every Wednesday night! Local DJs take over the decks for a weekly, anything-goes late-night session at Madrone."
   },
   {
     "theater": "Madrone Art Bar",
@@ -289,19 +337,11 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "TWANG PEAKS",
+    "title": "Aaron Hammerman",
     "startTime": "2027-01-15T18:30:00-08:00",
     "endTime": "2027-01-15T20:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/twang-peaks-4/2027-01-15/",
-    "synopsis": "Bluegrass, Swing & other S$*t\n6:30-8:30pm"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "WILD CARD",
-    "startTime": "2027-01-15T21:00:00-08:00",
-    "endTime": "2027-01-15T23:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/wild-card-2026-04-17-2027-01-15/2027-01-15/",
-    "synopsis": "Ante up! DJs King Most and White Mike host a night of drinks and dancing, dealing out your favorite hip hop, funk and dance jams—including some unexpected gems. Music starts at 9pm. $10 cover at 9:30pm / 21 & up w/ID"
+    "sourceUrl": "https://madroneartbar.com/event/the-deep-basement-shakers-2026-01-22-2026-03-26-2026-08-27-2027-01-28/",
+    "synopsis": "Aaron Hammerman of the Deep Basement Shakers specializes in primal, joint-rocking boogie, barrelhouse, blues and early R&B. Vintage, foot- stomping American roots music designed for good times. Let’s get down! 6:30 – 8:30pm No Cover"
   },
   {
     "theater": "Madrone Art Bar",
@@ -310,14 +350,6 @@
     "endTime": "2027-01-16T20:30:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/jim-washington-6-2025-12-20-2026-06-20-2026-07-18-2026-08-15/2027-01-16/",
     "synopsis": "Jazz Piano with Jim Washington 6:30-8:30pm"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "FRINGE: THE INDIE ROCK DANCE PARTY",
-    "startTime": "2027-01-16T21:00:00-08:00",
-    "endTime": "2027-01-16T23:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/fringe-the-indie-rock-dance-party-9-2021-08-21-2026-02-21-2026-04-18-2026-08-15-2027-01-16/2027-01-16/",
-    "synopsis": "Fringe spins Yeah Yeah Yeahs * The Killers * LCD Soundsystem * ROBYN * Cut Copy * Passion Pit * MGMT * The Strokes * Phoenix * Empire of the Sun * Wet Leg * Phoebe Bridgers * Foster the People * Chappell Roan * The White Stripes * CHVRCHES * Chromeo * Lorde * Icona Pop * Charli XCX and much more…\nFringe, the indie music video dance party, is every 3rd Saturday with DJs Blondie K, Starr Noir, subOctave, Jon, and DJ Tempo at Madrone Art Bar in San Francisco.\nFree fringe swag and LED cat ears while they last (arrive early).\nIndie Rock * Indie Pop * Indie Sleaze * 00s Indie Hits * Alternative Rock * Bloghaus * Electro Pop * Indie Anthems\n9pm-2am\nMadrone Art Bar\n500 Divisadero Street @ Fell\n$10 after 9:30pm at the door\n21 UP\n@fringesf\nVoted “Best Dance Party” in SFWeekly & SFBG"
   },
   {
     "theater": "Madrone Art Bar",
@@ -365,15 +397,15 @@
     "startTime": "2027-01-20T18:00:00-08:00",
     "endTime": "2027-01-20T20:00:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/madrone-x-sfpl-blind-book-art-challenge-2/",
-    "synopsis": "💝 📚 Join Madrone Art Bar and the SF Public Library for an early Valentine’s-themed art event! 🌹🍫\n6-8PM\n📖 Choose a gift-wrapped romance book and create an original artwork inspired by its first paragraph or page, without knowing anything else about the story. Put your imagination, interpretation, and creative instincts to the test as you connect visual art and literature in an unexpected way over drinks and community. 🎨🍷\n🖼️ At the end of the evening, participants will have the opportunity to share their artwork and take their book home. 📚\n🎨 All art supplies provided, though you’re welcome to bring your own favorite materials.\n21+ / 🍕 Outside food welcome!"
+    "synopsis": "💝 📚 Join Madrone Art Bar and the SF Public Library for an early Valentine’s-themed art event! 🌹🍫\n6-7:30PM\n📖 Choose a gift-wrapped romance book and create an original artwork inspired by its first paragraph or page, without knowing anything else about the story. Put your imagination, interpretation, and creative instincts to the test as you connect visual art and literature in an unexpected way over drinks and community. 🎨🍷\n🖼️ At the end of the evening, participants will have the opportunity to share their artwork and take their book home. 📚\n🎨 All art supplies provided, though you’re welcome to bring your own favorite materials.\n🥰 21+ / 🍕 Outside food welcome / 🚨 Space is limited! RSVP via Partiful"
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "MACY BLACKMAN",
-    "startTime": "2027-01-21T18:00:00-08:00",
-    "endTime": "2027-01-21T20:00:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/macy-blackman-5/2027-01-21/",
-    "synopsis": "6-8pm Macy Blackman on the Piano\nNo Cover\nNew Orleans R&B\nHearing Macy Blackman is like stepping into New Orleans in 1955."
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-01-20T21:30:00-08:00",
+    "endTime": "2027-01-21T00:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-01-20/",
+    "synopsis": "Our booth is open every Wednesday night! Local DJs take over the decks for a weekly, anything-goes late-night session at Madrone."
   },
   {
     "theater": "Madrone Art Bar",
@@ -385,19 +417,19 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "WeWorkHere",
+    "startTime": "2027-01-21T21:00:00-08:00",
+    "endTime": "2027-01-21T23:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/weworkhere-18/2027-01-21/",
+    "synopsis": "Local500 Presents:\nWeWorkHere\nYou’ve seen them behind the bar but tonight, they are mixing more than just cocktails. Madrone’s very own bar staff Dave, Noah, Rene and other locals are DJing a combination of HOUSE, TECHNO, and CLUB music. No Cover 9:00pm."
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Josh Gelfand",
     "startTime": "2027-01-22T04:00:00-08:00",
     "endTime": "2027-01-23T03:59:00-08:00",
     "sourceUrl": "https://madroneartbar.com/event/josh-gelfand-25-2025-11-28/2027-01-22/",
     "synopsis": "6:30pm-8:30pm Josh Gelfand on Piano\nPlaying all the songs from your one friend’s favorite playlist, and some of the ones from yours."
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "I HEART THE 90s",
-    "startTime": "2027-01-22T21:30:00-08:00",
-    "endTime": "2027-01-23T01:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/i-heart-the-90s-2025-11-28-2026-03-27-2026-09-25-2027-01-22/2027-01-22/",
-    "synopsis": "DJs Samala, Mr. Grant, N Such, Mama K and Sonny Phono rocking hip hop, dance, alternative, grunge, reggae, etc. VJ Teo with the live visual mixing of 90s music video classics and beyond. SF’s Original 90s Dance Party\nMusic starts at 9pm. $10 at 9:30pm / 21 & up w/ID"
   },
   {
     "theater": "Madrone Art Bar",
@@ -465,19 +497,27 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Aaron Hammerman",
-    "startTime": "2027-01-28T18:30:00-08:00",
-    "endTime": "2027-01-28T20:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/the-deep-basement-shakers-2026-01-22-2026-03-26-2026-08-27/2027-01-28/",
-    "synopsis": "Aaron Hammerman of the Deep Basement Shakers specializes in primal, joint-rocking boogie, barrelhouse, blues and early R&B. Vintage, foot- stomping American roots music designed for good times. Let’s get down! 6:30 – 8:30pm No Cover"
+    "title": "Off The Clock: A Divis Rock Night",
+    "startTime": "2027-01-28T19:00:00-08:00",
+    "endTime": "2027-01-28T23:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/off-the-clock-a-divis-rock-night/",
+    "synopsis": "7-11pm, $5 Cover\nCatch a killer night of local rock, funk, and punk grooves with SF’s own Long Tall Dan & The Foogie Boogies. Full lineup TBA!"
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Huney Knuckles",
-    "startTime": "2027-01-28T21:00:00-08:00",
-    "endTime": "2027-01-29T00:30:00-08:00",
-    "sourceUrl": "https://madroneartbar.com/event/huney-knuckles-14-2026-01-22-2026-07-23-2026-09-24/2027-01-28/",
-    "synopsis": "HUGE NOISE, world class musicianship, mind-bending solos, and uber funky jams\nKevin Wong, Darian Gray, Tony Peebles & Bian Sheu\n9pm-12:30am / $7\nThe newest kids on the block, the Huney Knuckles (formerly the Black Star Pirates) combines the left hand keyboard bass wizardry of Kevin Wong with the indomitable pocket of Darian Gray, touring drummer for Booker T Jones for the past 14 years. Founded in early 2021, the Huney Knuckles were birthed during the quarantine at Black Star Pirate BBQ when they teamed up with Grammy winning saxophonist Tony Peebles & Virtuoso guitarist Brian Sheu to bring the joy of live music to one of the first places in town to host socially distanced outdoor live music. Fusing watertight grooves with high energy shreds that will make you want to jump out of your seat, this 4-piece has made a huge noise in the local scene, drawing new fans left & right at every show with their world class musicianship, mind-bending solos, and uber-funky jams."
+    "title": "PAM&#8217;S PAGES Kickoff Party &#038; Art Pop-Up",
+    "startTime": "2027-01-29T17:00:00-08:00",
+    "endTime": "2027-01-29T20:00:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/pams-pages-kickoff-party-art-pop-up/",
+    "synopsis": "Join People!Art!Music! to celebrate the launch of PAM’S PAGES, a new neighborhood directory connecting Bay Area artists with paid gigs and open calls. Shop local artists, grab a drink, and learn how to get your work listed."
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "TWANG PEAKS",
+    "startTime": "2027-01-29T18:30:00-08:00",
+    "endTime": "2027-01-29T20:30:00-08:00",
+    "sourceUrl": "https://madroneartbar.com/event/twang-peaks-4-2027-01-15/",
+    "synopsis": "Bluegrass, Swing & other S$*t\n6:30-8:30pm"
   },
   {
     "theater": "Madrone Art Bar",

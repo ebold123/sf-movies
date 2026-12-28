@@ -1,35 +1,51 @@
 [
   {
     "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-06-02T21:30:00-07:00",
-    "endTime": "2027-06-03T00:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-02/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-06-09T21:30:00-07:00",
-    "endTime": "2027-06-10T00:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-09/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "MADRONE OPEN DECKS",
-    "startTime": "2027-06-16T21:30:00-07:00",
-    "endTime": "2027-06-17T00:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-16/",
-    "synopsis": "9:30pm-12:30am\nMore details to come!"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "STRAIGHTEN IT OUT",
     "startTime": "2027-06-12T04:00:00-07:00",
     "endTime": "2027-06-13T03:59:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/straighten-it-out-2025-12-13-2027-01-09/2027-06-12/",
     "synopsis": "Every 2nd Saturday\nSTRAIGHTEN IT OUT\nMadrone, 500 Divisadero St., SF\n21+ | 9pm-2am | $10 at 9:30PM\nStraight up, we play the jams we love. Whether it’s that song you heard growing up that you know all the words to, or a fresh new track that just dropped last week. We’ll even smack it up, flip it, and remix it on the fly if we’re feeling ourselves… And no genre is safe. If it makes you move, we play it!\nresidents\nPROOF\nANT ONE\nJERRY NICE\n+ special guests\ngenre\nHip-Hop, R&B, Classics, Remixes"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Big Brain",
+    "startTime": "2027-06-02T18:30:00-07:00",
+    "endTime": "2027-06-02T20:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/jerome-clay-2-2025-12-03-2026-02-04-2027-02-03/2027-06-02/",
+    "synopsis": "A lecture series and party for smarties.\nHosted by Big Brain\n7pm-8:45pm\nAdvance tickets available at Big Brain SF"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Monthly Trivia Night",
+    "startTime": "2027-06-09T19:00:00-07:00",
+    "endTime": "2027-06-09T21:00:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/monthly-trivia-night-2027-01-13-2027-02-10/2027-06-09/",
+    "synopsis": "7-9PM, Free\nThe 2nd Wednesday of every month. Join us for a new monthly trivia night @ Madrone!"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "WILD CARD",
+    "startTime": "2027-06-18T21:00:00-07:00",
+    "endTime": "2027-06-18T23:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/wild-card-2026-04-17-2027-02-19/2027-06-18/",
+    "synopsis": "Ante up! DJs King Most and White Mike host a night of drinks and dancing, dealing out your favorite hip hop, funk and dance jams—including some unexpected gems. Music starts at 9pm. $10 cover at 9:30pm / 21 & up w/ID"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "FRINGE: THE INDIE ROCK DANCE PARTY",
+    "startTime": "2027-06-19T21:00:00-07:00",
+    "endTime": "2027-06-19T23:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/fringe-the-indie-rock-dance-party-9-2021-08-21-2026-02-21-2026-04-18-2026-08-15-2027-01-16-2027-02-20/2027-06-19/",
+    "synopsis": "Fringe spins Yeah Yeah Yeahs * The Killers * LCD Soundsystem * ROBYN * Cut Copy * Passion Pit * MGMT * The Strokes * Phoenix * Empire of the Sun * Wet Leg * Phoebe Bridgers * Foster the People * Chappell Roan * The White Stripes * CHVRCHES * Chromeo * Lorde * Icona Pop * Charli XCX and much more…\nFringe, the indie music video dance party, is every 3rd Saturday with DJs Blondie K, Starr Noir, subOctave, Jon, and DJ Tempo at Madrone Art Bar in San Francisco.\nFree fringe swag and LED cat ears while they last (arrive early).\nIndie Rock * Indie Pop * Indie Sleaze * 00s Indie Hits * Alternative Rock * Bloghaus * Electro Pop * Indie Anthems\n9pm-2am\nMadrone Art Bar\n500 Divisadero Street @ Fell\n$10 after 9:30pm at the door\n21 UP\n@fringesf\nVoted “Best Dance Party” in SFWeekly & SFBG"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "I HEART THE 90s",
+    "startTime": "2027-06-25T21:30:00-07:00",
+    "endTime": "2027-06-26T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/i-heart-the-90s-2025-11-28-2026-03-27-2026-09-25-2027-01-22-2027-02-26/2027-06-25/",
+    "synopsis": "DJs Samala, Mr. Grant, N Such, Mama K and Sonny Phono rocking hip hop, dance, alternative, grunge, reggae, etc. VJ Teo with the live visual mixing of 90s music video classics and beyond. SF’s Original 90s Dance Party\nMusic starts at 9pm. $10 at 9:30pm / 21 & up w/ID"
   },
   {
     "theater": "Madrone Art Bar",
@@ -49,11 +65,11 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Big Brain",
-    "startTime": "2027-06-02T18:30:00-07:00",
-    "endTime": "2027-06-02T20:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/jerome-clay-2-2025-12-03-2026-02-04-2027-01-06/2027-06-02/",
-    "synopsis": "A lecture series and party for smarties.\nHosted by Big Brain\n7pm-8:45pm\nAdvance tickets available at Big Brain SF"
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-06-02T21:30:00-07:00",
+    "endTime": "2027-06-03T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-02/",
+    "synopsis": "Our booth is open every Wednesday night! Local DJs take over the decks for a weekly, anything-goes late-night session at Madrone."
   },
   {
     "theater": "Madrone Art Bar",
@@ -129,11 +145,11 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "Monthly Trivia Night",
-    "startTime": "2027-06-09T19:00:00-07:00",
-    "endTime": "2027-06-09T21:00:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/monthly-trivia-night-2027-01-13/2027-06-09/",
-    "synopsis": "7-9PM, Free\nThe 2nd Wednesday of every month. Join us for a new monthly trivia night @ Madrone!"
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-06-09T21:30:00-07:00",
+    "endTime": "2027-06-10T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-09/",
+    "synopsis": "Our booth is open every Wednesday night! Local DJs take over the decks for a weekly, anything-goes late-night session at Madrone."
   },
   {
     "theater": "Madrone Art Bar",
@@ -225,11 +241,27 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-06-16T21:30:00-07:00",
+    "endTime": "2027-06-17T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-16/",
+    "synopsis": "Our booth is open every Wednesday night! Local DJs take over the decks for a weekly, anything-goes late-night session at Madrone."
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "MACY BLACKMAN",
     "startTime": "2027-06-17T18:00:00-07:00",
     "endTime": "2027-06-17T20:00:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/macy-blackman-5/2027-06-17/",
     "synopsis": "6-8pm Macy Blackman on the Piano\nNo Cover\nNew Orleans R&B\nHearing Macy Blackman is like stepping into New Orleans in 1955."
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "WeWorkHere",
+    "startTime": "2027-06-17T21:00:00-07:00",
+    "endTime": "2027-06-17T23:00:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/weworkhere-18/2027-06-17/",
+    "synopsis": "Local500 Presents:\nWeWorkHere\nYou’ve seen them behind the bar but tonight, they are mixing more than just cocktails. Madrone’s very own bar staff Dave, Noah, Rene and other locals are DJing a combination of HOUSE, TECHNO, and CLUB music. No Cover 9:00pm."
   },
   {
     "theater": "Madrone Art Bar",
@@ -241,27 +273,11 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "WILD CARD",
-    "startTime": "2027-06-18T21:00:00-07:00",
-    "endTime": "2027-06-18T23:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/wild-card-2026-04-17-2027-01-15/2027-06-18/",
-    "synopsis": "Ante up! DJs King Most and White Mike host a night of drinks and dancing, dealing out your favorite hip hop, funk and dance jams—including some unexpected gems. Music starts at 9pm. $10 cover at 9:30pm / 21 & up w/ID"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "Jim Washington",
     "startTime": "2027-06-19T18:30:00-07:00",
     "endTime": "2027-06-19T20:30:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/jim-washington-6-2025-12-20-2026-06-20-2026-07-18-2026-08-15/2027-06-19/",
     "synopsis": "Jazz Piano with Jim Washington 6:30-8:30pm"
-  },
-  {
-    "theater": "Madrone Art Bar",
-    "title": "FRINGE: THE INDIE ROCK DANCE PARTY",
-    "startTime": "2027-06-19T21:00:00-07:00",
-    "endTime": "2027-06-19T23:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/fringe-the-indie-rock-dance-party-9-2021-08-21-2026-02-21-2026-04-18-2026-08-15-2027-01-16/2027-06-19/",
-    "synopsis": "Fringe spins Yeah Yeah Yeahs * The Killers * LCD Soundsystem * ROBYN * Cut Copy * Passion Pit * MGMT * The Strokes * Phoenix * Empire of the Sun * Wet Leg * Phoebe Bridgers * Foster the People * Chappell Roan * The White Stripes * CHVRCHES * Chromeo * Lorde * Icona Pop * Charli XCX and much more…\nFringe, the indie music video dance party, is every 3rd Saturday with DJs Blondie K, Starr Noir, subOctave, Jon, and DJ Tempo at Madrone Art Bar in San Francisco.\nFree fringe swag and LED cat ears while they last (arrive early).\nIndie Rock * Indie Pop * Indie Sleaze * 00s Indie Hits * Alternative Rock * Bloghaus * Electro Pop * Indie Anthems\n9pm-2am\nMadrone Art Bar\n500 Divisadero Street @ Fell\n$10 after 9:30pm at the door\n21 UP\n@fringesf\nVoted “Best Dance Party” in SFWeekly & SFBG"
   },
   {
     "theater": "Madrone Art Bar",
@@ -305,6 +321,14 @@
   },
   {
     "theater": "Madrone Art Bar",
+    "title": "MADRONE OPEN DECKS",
+    "startTime": "2027-06-23T21:30:00-07:00",
+    "endTime": "2027-06-24T00:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/madrone-open-decks/2027-06-23/",
+    "synopsis": "Our booth is open every Wednesday night! Local DJs take over the decks for a weekly, anything-goes late-night session at Madrone."
+  },
+  {
+    "theater": "Madrone Art Bar",
     "title": "Aaron Hammerman",
     "startTime": "2027-06-24T18:30:00-07:00",
     "endTime": "2027-06-24T20:30:00-07:00",
@@ -329,14 +353,6 @@
   },
   {
     "theater": "Madrone Art Bar",
-    "title": "I HEART THE 90s",
-    "startTime": "2027-06-25T21:30:00-07:00",
-    "endTime": "2027-06-26T01:30:00-07:00",
-    "sourceUrl": "https://madroneartbar.com/event/i-heart-the-90s-2025-11-28-2026-03-27-2026-09-25-2027-01-22/2027-06-25/",
-    "synopsis": "DJs Samala, Mr. Grant, N Such, Mama K and Sonny Phono rocking hip hop, dance, alternative, grunge, reggae, etc. VJ Teo with the live visual mixing of 90s music video classics and beyond. SF’s Original 90s Dance Party\nMusic starts at 9pm. $10 at 9:30pm / 21 & up w/ID"
-  },
-  {
-    "theater": "Madrone Art Bar",
     "title": "Let&#8217;s Go Disco",
     "startTime": "2027-06-26T04:00:00-07:00",
     "endTime": "2027-06-27T03:59:00-07:00",
@@ -358,5 +374,21 @@
     "endTime": "2027-06-27T01:30:00-07:00",
     "sourceUrl": "https://madroneartbar.com/event/lets-go-disco-8-2026-01-24-2026-02-28-2026-03-28-2026-04-25-2026-07-25-2026-11-28-2027-01-23/2027-06-26/",
     "synopsis": "Let’s Go Disco in San Francisco 🌈 🪩\nEarly arrival recommended.\nBe yourself. Dress to dance.\nmotel club presents\nLet’s Go Disco\nMadrone Art Bar\n$10 9:30pm\n \n@motel.club\n@madroneartbar"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "SUNDAY B3 SESSIONS",
+    "startTime": "2027-06-27T21:00:00-07:00",
+    "endTime": "2027-06-27T21:00:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/spikes-open-mic-sunday-b3-sessions-2025-11-23/2027-06-27/",
+    "synopsis": "Sunday B3 Sessions Hosted by Adam Shulman and Mike Olmos\nSwinging soul jazz with a jam session to follow\n9pm-Close\n \nNo Cover"
+  },
+  {
+    "theater": "Madrone Art Bar",
+    "title": "Motown on Mondays",
+    "startTime": "2027-06-28T19:00:00-07:00",
+    "endTime": "2027-06-29T01:30:00-07:00",
+    "sourceUrl": "https://madroneartbar.com/event/motown-on-mondays-79-2025-12-01-2026-04-27/2027-06-28/",
+    "synopsis": "It’s only Monday if you treat it like one! DJ Gordo Cabeza and weekly guests play originals, exclusive remixes and close relatives of your favorite Motown songs. The most talked about night in town! Starting at 7pm. Doors 4pm – 2am / 21 & up w/ID $5 cover after 8pm"
   }
 ]
