@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-29T20:50:43.254Z",
+  "generatedAt": "2026-12-30T23:49:14.502Z",
   "status": "discrepancies",
   "report": {
     "matched": 3,
@@ -116,10 +116,6 @@
       {
         "title": "Night Moves",
         "startTime": "2027-01-24T15:00:00-08:00"
-      },
-      {
-        "title": "A Bronx Tale",
-        "startTime": "2027-01-29T19:30:00-08:00"
       },
       {
         "title": "COMEDY: Erik Martini",
