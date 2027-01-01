@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-31T20:35:57.792Z",
+  "generatedAt": "2027-01-01T20:55:08.512Z",
   "status": "discrepancies",
   "report": {
     "matched": 3,
@@ -90,8 +90,28 @@
         "startTime": "2027-01-10T19:00:00-08:00"
       },
       {
+        "title": "Two Mules for Sister Sara",
+        "startTime": "2027-01-13T19:00:00-08:00"
+      },
+      {
         "title": "High Heels",
         "startTime": "2027-01-14T19:30:00-08:00"
+      },
+      {
+        "title": "High Heels",
+        "startTime": "2027-01-17T12:45:00-08:00"
+      },
+      {
+        "title": "Snake Eyes",
+        "startTime": "2027-01-17T15:30:00-08:00"
+      },
+      {
+        "title": "Media Meltdown Movie Madhouse presents: Hobitit",
+        "startTime": "2027-01-17T18:00:00-08:00"
+      },
+      {
+        "title": "Hard to Be a God",
+        "startTime": "2027-01-20T19:00:00-08:00"
       },
       {
         "title": "Night Moves",
@@ -124,7 +144,7 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 7,
+      "ours": 8,
       "scenef": 0
     }
   }
